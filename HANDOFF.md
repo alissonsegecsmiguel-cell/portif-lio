@@ -1,12 +1,16 @@
 # HANDOFF
 
-Atualizado em 11/11/2026 (America/Sao_Paulo).
+Atualizado em 12/11/2026 (America/Sao_Paulo).
+
+## Publicação
+
+- 12/11/2026: dev integrada na main a pedido do usuário, com as seções Sites e Aulas.
 
 ## Estado do site
 
 - O portfólio em /portfolio permanece público.
 - O projeto é estático, com HTML, CSS e JavaScript em portfolio/index.html.
-- Esta entrega adiciona duas seções: Sites (04) e Aulas (08). A dev aguarda conferência na prévia da Vercel antes de qualquer publicação na main.
+- Esta entrega adiciona duas seções: Sites (04) e Aulas (08), publicadas na main em 12/11/2026.
 - A próxima evolução do painel será uma área com acesso por login.
 
 ## Sites
