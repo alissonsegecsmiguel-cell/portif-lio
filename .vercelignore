@@ -27,3 +27,5 @@
 **/README.md
 # Catálogos de referência são locais; os recursos usados pelo site ficam em assets/.
 /portfolio/referenciais/
+# Relatórios e quadros de revisão locais.
+/relatorios

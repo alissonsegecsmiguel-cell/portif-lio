@@ -12,7 +12,7 @@ const compile = rules => (rules || []).map(r => ({
 const redirects = compile(vercel.redirects), rewrites = compile(vercel.rewrites);
 const headerRules = compile(vercel.headers);
 const applyRule = (r, match) => r.destination.replace('/:path*', match[1] ? '/' + match[1] : '');
-const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.mp4':'video/mp4','.woff2':'font/woff2','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif'};
+const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.mp4':'video/mp4','.webm':'video/webm','.woff2':'font/woff2','.webp':'image/webp','.png':'image/png','.svg':'image/svg+xml','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif'};
 http.createServer((req, res) => {
   if (!['GET', 'HEAD'].includes(req.method)) { res.writeHead(405).end(); return; }
   let file, requestPath;

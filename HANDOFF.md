@@ -1,21 +1,42 @@
 # HANDOFF
 
-Atualizado em 03/11/2026 (America/Sao_Paulo).
+Atualizado em 11/11/2026 (America/Sao_Paulo).
 
 ## Estado do site
 
 - O portfólio em /portfolio permanece público.
 - O projeto é estático, com HTML, CSS e JavaScript em portfolio/index.html.
-- Esta entrega revisa a documentação de continuidade e o fluxo de trabalho, sem alteração visual.
+- Esta entrega adiciona duas seções: Sites (04) e Aulas (08). A dev aguarda conferência na prévia da Vercel antes de qualquer publicação na main.
 - A próxima evolução do painel será uma área com acesso por login.
+
+## Sites
+
+- Seção #sites, entre Cases e Habilidades, com o link "Sites" no menu, entre Resultados e Habilidades.
+- Quatro cards: Caderninho na Mão, Igreja Kemuel, Plataforma financeira privada e Este portfólio. O primeiro é o destaque.
+- Cada card tem um vídeo curto dentro de uma moldura de navegador. No computador, o lado do vídeo alterna; no celular, o vídeo fica em cima.
+- Vídeos em portfolio/assets/sites/: MP4 (H.264) e WebM (VP9), com 8 a 12 segundos, sem áudio e com até 1,5 MB cada, além de um poster WebP do primeiro quadro.
+- Os vídeos carregam e tocam somente com o card visível e pausam fora da tela. Com a pausa global ou o movimento reduzido, fica só o poster.
+- O card da plataforma privada não tem link. No lugar do botão, mostra um selo de acesso restrito. O vídeo usa somente nomes genéricos e números fictícios, e a moldura mostra "painel privado".
+- O vídeo do portfólio foi gravado da prévia local, antes da inclusão das seções novas.
+
+## Aulas
+
+- Seção #aulas, entre Sobre e Perguntas.
+- Player 16:9 com capa e botão de play. O iframe do YouTube (youtube-nocookie.com) só é criado depois do clique, já com autoplay.
+- Dois cards selecionáveis trocam o vídeo sem recarregar a página. A aula mais recente abre selecionada. O card ativo usa o token --electric.
+- Botão "Ver o canal" para o canal do YouTube, em nova aba.
+- Os resumos das duas aulas aguardam revisão do autor.
 
 ## Estrutura
 
 - portfolio/index.html: página principal do portfólio.
 - portfolio/assets/: imagens, vídeos, ícones e fontes utilizados pelo site.
-- portfolio/assets/design_system_portifolio.html: referência de identidade visual.
+- portfolio/assets/sites/: vídeos e posters da seção Sites.
+- portfolio/assets/design_system_portifolio.html: referência de identidade visual. Agora inclui a moldura de navegador, o card de site, o selo privado e o player de aulas, com exemplo e especificação.
 - vercel.json: rotas e configuração de publicação.
+- serve.cjs: prévia local; passou a servir .webm como video/webm.
 - .vercelignore: arquivos auxiliares excluídos do deploy.
+- relatorios/: material local de revisão, fora do Git e do deploy.
 
 ## Decisões de copy e design
 
@@ -24,6 +45,8 @@ Atualizado em 03/11/2026 (America/Sao_Paulo).
 - Preservar os ajustes de primeira dobra mobile, o carrossel de clientes e os botões de contato.
 - Manter a pausa global de animações e a preferência por movimento reduzido.
 - A futura área com login seguirá o mesmo design system.
+- Numeração das seções: 02 Experiência, 03 Cases, 04 Sites, 05 Habilidades, 06 Como eu trabalho, 07 Sobre, 08 Aulas, 09 Perguntas, 10 Contato.
+- Os botões dos sites usam o estilo secundário, para manter o WhatsApp como único CTA primário.
 
 ## Decisões registradas
 
@@ -31,11 +54,20 @@ Atualizado em 03/11/2026 (America/Sao_Paulo).
 - Todo trabalho ocorre na branch dev. Se ela não existir, criar a partir da main, respeitando uma eventual dev já existente no origin.
 - Ao final de cada tarefa, atualizar este handoff, revisar os commits ainda não enviados, fazer commit e push da dev depois de confirmar que seu conteúdo é adequado para publicação no GitHub.
 - Não fazer merge nem push na main sem o usuário escrever "publica". Quando isso ocorrer, integrar dev na main e registrar a publicação neste arquivo.
-- Manter os documentos auxiliares e portfolio/referenciais/ fora do deploy pelas regras de .vercelignore.
+- Manter os documentos auxiliares, portfolio/referenciais/ e relatorios/ fora do deploy pelas regras de .vercelignore.
 - Preservar as alterações do usuário e descrever com precisão apenas mudanças e validações apropriadas para este documento público.
+- Vídeos de projetos privados usam somente dados fictícios e nomes genéricos, conferidos quadro a quadro antes do uso.
+
+## Validações desta entrega
+
+- Prévia local em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390: sem rolagem horizontal, sem erros no console e sem recursos quebrados.
+- Nenhum iframe do YouTube antes do clique; troca de aula por clique e por teclado.
+- Vídeos dos sites tocam só quando visíveis; com a pausa global e o movimento reduzido, fica só o poster.
+- MP4 com HTTP Range nas duas URLs; abertura direta de portfolio/index.html com posters e vídeos funcionando.
 
 ## Próximas tarefas de copy e código
 
+- Revisar os resumos das aulas.
 - Aplicar os próximos refinamentos de copy solicitados pelo usuário.
 - Planejar a evolução da área com login antes da implementação.
 - Preservar a aparência do portfólio nas revisões de código e nos testes responsivos.

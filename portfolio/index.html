@@ -1060,6 +1060,102 @@
       .fold-cta{margin-top:20px;padding:8px 0}
       .fold-whatsapp.hero-whatsapp{min-height:52px;padding-inline:16px;font-size:12px}
     }
+
+    /* Sites e Aulas: moldura de navegador, card de site e player de aulas do design system. */
+    .sites.ds-group,.lessons.ds-group{position:relative;isolation:isolate;overflow:hidden;padding:var(--section-space) var(--pad) calc(var(--section-space) + 24px);border-bottom:1px solid var(--line);background:var(--void)}
+    .sites.ds-group::before,.lessons.ds-group::before{content:'';position:absolute;width:720px;height:720px;right:-320px;top:-120px;background:radial-gradient(ellipse,#6c63ff0c,transparent 68%);animation:bloom 14s var(--ease) infinite alternate;pointer-events:none;z-index:-1}
+    :is(.sites,.lessons) .section-inner{max-width:1440px;margin:auto}
+    :is(.sites,.lessons) .ds-top{display:flex;justify-content:space-between;gap:20px;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:24px;color:var(--signal)}
+    :is(.sites,.lessons) .ds-top span:last-child{color:var(--muted);text-align:right}
+    :is(.sites,.lessons) .ds-head{display:grid;grid-template-columns:1.2fr 1fr;align-items:end;gap:60px;margin-bottom:40px}
+    :is(.sites,.lessons) .ds-head h2{font:500 clamp(44px,5vw,76px)/1.02 var(--font-primary);letter-spacing:-.065em}
+    :is(.sites,.lessons) .ds-head em{font:300 1.04em/1 var(--font-editorial);letter-spacing:-.06em;font-style:normal;color:var(--signal)}
+    :is(.sites,.lessons) .ds-head p{max-width:430px;font:400 14px/1.8 var(--font-ui);color:var(--muted)}
+    :is(.sites-title,.lessons-title) .line-mask{display:block;margin-inline:-.05em}
+    :is(.sites-title,.lessons-title) .line-mask>span{animation:none}
+    html.js-motion :is(.sites-title,.lessons-title):not(.is-in) .line-mask>span{opacity:0;transform:translateY(110%)}
+    html.js-motion :is(.sites-title,.lessons-title).is-in .line-mask>span{animation:line-rise 1.25s var(--ease) both;animation-delay:var(--delay,0ms)}
+    :is(html.motion-paused,html.motion-reduced,html.preview-render) :is(.sites-title,.lessons-title) .line-mask>span{animation:none!important;opacity:1!important;transform:none!important}
+
+    .site-list{display:grid;gap:24px}
+    .site-card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(32px,4vw,64px);padding:clamp(20px,2.2vw,32px);border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(145deg,#a9a5ff08,transparent 60%),var(--void-soft);box-shadow:inset 0 1px 0 #ffffff0d}
+    .site-card[data-rise]{transition:opacity .9s var(--ease),transform .9s var(--ease),border-color .4s var(--ease);transition-delay:var(--delay,0ms),var(--delay,0ms),0ms}
+    .site-card:hover{border-color:color-mix(in srgb,var(--signal) 40%,transparent)}
+    .site-card--featured{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+    .site-card:nth-child(even) .browser-frame{order:2}
+    .site-card__body{min-width:0;display:grid;justify-items:start;gap:16px}
+    .site-card__type{color:var(--signal)}
+    .site-card h3{font:500 clamp(30px,3vw,44px)/1.05 var(--font-primary);letter-spacing:-.06em}
+    .site-card--featured h3{font-size:clamp(36px,3.6vw,56px)}
+    .site-card__body>p:not(.caps):not(.site-seal){max-width:46ch;color:var(--muted);font:400 15px/1.7 var(--font-ui)}
+    .site-tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+    .site-card .button{margin-top:8px}
+    .site-seal{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:8px;padding:0 20px;border:1px dashed var(--line);border-radius:100px;color:var(--muted);font:500 12px/1.4 var(--font-ui)}
+    .site-seal .icon{width:16px;height:16px;color:var(--signal)}
+    .browser-frame{position:relative;min-width:0;margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--void);box-shadow:inset 0 1px 0 #ffffff0d,0 20px 60px #0003}
+    .browser-frame__bar{display:flex;align-items:center;gap:16px;height:40px;padding:0 16px;border-bottom:1px solid var(--line);background:#ffffff05}
+    .browser-frame__dots{display:flex;gap:6px;flex:none}.browser-frame__dots i{width:8px;height:8px;border-radius:50%;background:#ffffff26}
+    .browser-frame__url{flex:1;min-width:0;max-width:320px;margin-inline:auto;padding:4px 14px;border:1px solid var(--line);border-radius:100px;font:400 10px/1.5 var(--font-mono);letter-spacing:.06em;color:var(--muted);text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+    .browser-frame__bar::after{content:'';width:34px;flex:none}
+    .browser-frame__screen{position:relative;aspect-ratio:16/10;background:var(--void-soft)}
+    .browser-frame__screen :is(img,video){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+    .browser-frame__screen video{opacity:0;transition:opacity .6s var(--ease)}
+    .browser-frame.is-playing .browser-frame__screen video{opacity:1}
+    :is(html.motion-paused,html.motion-reduced) .browser-frame__screen video{opacity:0!important}
+
+    .lessons-layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;align-items:start}
+    .lesson-player{min-width:0}
+    .lesson-player__frame{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--void-soft);box-shadow:inset 0 1px 0 #ffffff0d,0 20px 60px #0003}
+    .lesson-player__cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+    .lesson-player__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .lesson-play{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:16px;width:100%;padding:0;border:0;border-radius:inherit;background:linear-gradient(0deg,#050506cc,#05050633 55%,transparent);color:var(--ink)}
+    .lesson-play__icon{display:grid;place-items:center;width:88px;height:88px;border:1px solid #b0acff77;border-radius:50%;background:linear-gradient(180deg,#918bff,#8179ff 60%,#6c63ff);color:var(--void);box-shadow:inset 0 1px 0 #fff6,0 8px 28px #6c63ff40;transition:transform .4s var(--ease),box-shadow .4s}
+    .lesson-play__icon .icon{width:30px;height:30px;fill:currentColor;stroke:none;margin-left:4px}
+    .lesson-play:hover .lesson-play__icon{transform:scale(1.06);box-shadow:inset 0 1px 0 #fff8,0 0 40px #6c63ff55}
+    .lesson-play:hover~.lesson-player__cover,.lesson-player__frame:hover .lesson-player__cover{transform:scale(1.03)}
+    .lesson-play:focus-visible{outline:2px solid var(--signal);outline-offset:-6px}
+    .lesson-player__meta{display:grid;gap:8px;padding-top:18px}
+    .lesson-player__meta .caps{color:var(--signal)}
+    .lesson-player__title{font:500 clamp(20px,2vw,26px)/1.3 var(--font-ui);letter-spacing:-.035em}
+    .lesson-side{display:grid;gap:20px;justify-items:start;min-width:0}
+    .lesson-list{display:grid;gap:12px;width:100%;margin:0;padding:0;list-style:none}
+    .lesson-card{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:start;width:100%;padding:14px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.02);color:var(--ink);text-align:left;transition:border-color .4s var(--ease),background .4s var(--ease),box-shadow .4s var(--ease)}
+    .lesson-card:hover{border-color:color-mix(in srgb,var(--signal) 40%,transparent)}
+    .lesson-card[aria-pressed="true"]{border-color:var(--electric);background:color-mix(in srgb,var(--electric) 10%,transparent);box-shadow:inset 0 0 0 1px var(--electric),0 0 32px #6c63ff1a}
+    .lesson-play>.caps{padding:6px 14px;border:1px solid var(--line);border-radius:100px;background:#050506b3;color:var(--ink)}
+    @supports(backdrop-filter:blur(8px)){.lesson-play>.caps{background:#05050680;backdrop-filter:blur(8px)}}
+    .lesson-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+    .lesson-card__body{display:grid;gap:6px;min-width:0}
+    .lesson-card__body .caps{font-size:9px;color:var(--muted)}
+    .lesson-card[aria-pressed="true"] .lesson-card__body .caps{color:var(--signal)}
+    .lesson-card strong{font:600 14px/1.4 var(--font-ui);letter-spacing:-.01em}
+    .lesson-card__summary{font:400 13px/1.6 var(--font-ui);color:var(--muted)}
+
+    @media(max-width:1199px){.lessons-layout{grid-template-columns:1fr}.lesson-list{grid-template-columns:repeat(2,minmax(0,1fr))}.lesson-card{grid-template-columns:1fr}}
+    @media(max-width:1100px){:is(.sites,.lessons) .ds-head{gap:40px}}
+    @media(max-width:800px){
+      :is(.sites,.lessons) .ds-head{grid-template-columns:1fr;gap:24px;margin-bottom:32px}
+      .site-card,.site-card--featured{grid-template-columns:1fr;gap:24px}
+      .site-card:nth-child(even) .browser-frame{order:0}
+      .site-card__body{padding:0 4px 4px}
+      .lesson-play__icon{width:72px;height:72px}
+    }
+    @media(max-width:600px){.lesson-list{grid-template-columns:1fr}.lesson-card{grid-template-columns:112px minmax(0,1fr);gap:14px;padding:12px}}
+    @media(max-width:430px){
+      :is(.sites,.lessons) .ds-top{font-size:9px;gap:16px}
+      :is(.sites,.lessons) .ds-top span:last-child{max-width:20ch}
+      :is(.sites,.lessons) .ds-head h2{font-size:44px}
+      .site-card{padding:12px 12px 22px;border-radius:16px}
+      .site-card h3,.site-card--featured h3{font-size:32px}
+      .browser-frame{border-radius:12px}
+      .browser-frame__bar{height:32px;padding:0 12px;gap:10px}.browser-frame__dots i{width:6px;height:6px}.browser-frame__url{font-size:9px;padding:3px 10px}.browser-frame__bar::after{width:24px}
+      .lesson-card{grid-template-columns:96px minmax(0,1fr)}
+      .lesson-card__summary{font-size:12px}
+      .lesson-play__icon{width:60px;height:60px}.lesson-play__icon .icon{width:22px;height:22px}
+      .lesson-play .caps{display:none}
+      .lesson-side .button{width:100%}
+    }
+    @media(prefers-reduced-motion:reduce){.browser-frame__screen video{display:none}:is(.sites-title,.lessons-title) .line-mask>span{animation:none!important;opacity:1!important;transform:none!important}.lesson-player__cover{transition:none}}
   </style>
 </head>
 <body id="top">
@@ -1068,7 +1164,7 @@
   <header class="nav">
     <nav class="nav-inner wrap" aria-label="Navegação principal">
       <a class="brand" href="#inicio" aria-label="Alisson Segecs / início"><svg class="brand-symbol icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 19 4-11 5-5 7 7-5 5-11 4Zm0 0 7-7m-3-4 7 7m-4-13 10 10"/><circle cx="13" cy="11" r="1.5"/></svg><span>Alisson Segecs<span class="editorial">.</span></span></a>
-      <div class="nav-capsule"><a href="#inicio" aria-current="location">Visão geral</a><a href="#resultados">Resultados</a><a href="#habilidades">Habilidades</a><a href="#materiais">Materiais</a><a href="#contato">Contato</a></div>
+      <div class="nav-capsule"><a href="#inicio" aria-current="location">Visão geral</a><a href="#resultados">Resultados</a><a href="#sites">Sites</a><a href="#habilidades">Habilidades</a><a href="#materiais">Materiais</a><a href="#contato">Contato</a></div>
       <div class="nav-right"><a class="nav-contact" href="#contato">Vamos conversar <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
       <button class="button button-icon button-sm" type="button" data-motion-toggle aria-pressed="false" aria-label="Pausar animações"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path data-pause-icon d="M8 5v14M16 5v14"/></svg></button></div>
     </nav>
@@ -1388,9 +1484,85 @@
       <div class="fold-cta"><a class="button button-primary magnetic hero-whatsapp fold-whatsapp" href="https://wa.me/5511936188143?text=Alisson%2C%20posso%20te%20apresentar%20meu%20projeto%3F" target="_blank" rel="noopener noreferrer" aria-label="Conversar com Alisson no WhatsApp, abre em nova aba"><svg class="icon hero-whatsapp__chat" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.2 7.65L3 20.5l1.35-5.3A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8 7.5h1.5l1 3-1.25 1.25a9 9 0 0 0 3.5 3.5L14 14l3 1v1.5a1 1 0 0 1-1 1A10.5 10.5 0 0 1 6.5 8.5a1 1 0 0 1 1-1H8Z"/></svg><span>Conversar no WhatsApp</span><span class="hero-whatsapp__arrow" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></span></a></div>
     </section>
 
+    <section class="sites ds-group" id="sites" aria-labelledby="sites-title" tabindex="-1">
+      <div class="section-inner">
+        <div class="ds-top caps" data-rise><span>04 / SITES</span><span>DESIGN, CÓDIGO E TESTES</span></div>
+        <header class="ds-head">
+          <h2 class="sites-title" id="sites-title" data-lines-reveal><span class="line-mask" style="--delay:90ms"><span>Também construo as páginas.</span></span> <span class="line-mask" style="--delay:200ms"><span><em>Do design ao código.</em></span></span></h2>
+          <p data-rise style="--delay:240ms">Quatro projetos recentes, com design system próprio, testes automatizados e atenção total ao celular.</p>
+        </header>
+        <div class="site-list">
+          <article class="site-card site-card--featured" data-rise aria-labelledby="site-caderninho-title">
+            <figure class="browser-frame" data-site-video>
+              <div class="browser-frame__bar" aria-hidden="true"><span class="browser-frame__dots"><i></i><i></i><i></i></span><span class="browser-frame__url">l.fluenti.com.br/caderninho</span></div>
+              <div class="browser-frame__screen">
+                <img src="assets/sites/caderninho.webp" alt="" width="1280" height="800" loading="lazy" decoding="async">
+                <video muted loop playsinline preload="none" poster="assets/sites/caderninho.webp" width="1280" height="800" aria-label="Vídeo da página Caderninho na Mão sendo navegada"><source data-src="assets/sites/caderninho.webm" type="video/webm"><source data-src="assets/sites/caderninho.mp4" type="video/mp4"></video>
+              </div>
+            </figure>
+            <div class="site-card__body">
+              <p class="caps site-card__type">Página de vendas · Profa. Marcia Macedo</p>
+              <h3 id="site-caderninho-title">Caderninho na Mão</h3>
+              <p>Página de vendas de um caderno para estudantes de português. O caderno pode ser folheado na tela, com setas, teclado ou arraste. Ilustrações em aquarela e venda para o Brasil e o exterior.</p>
+              <ul class="site-tags" aria-label="Destaques do projeto"><li class="badge">Caderno interativo</li><li class="badge">33 testes automatizados</li><li class="badge">Imagens otimizadas</li></ul>
+              <a class="button" href="https://l.fluenti.com.br/caderninho/" target="_blank" rel="noopener" aria-label="Visitar a página Caderninho na Mão, abre em nova aba">Visitar a página <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            </div>
+          </article>
+          <article class="site-card" data-rise aria-labelledby="site-kemuel-title">
+            <figure class="browser-frame" data-site-video>
+              <div class="browser-frame__bar" aria-hidden="true"><span class="browser-frame__dots"><i></i><i></i><i></i></span><span class="browser-frame__url">igrejakemuel.com.br</span></div>
+              <div class="browser-frame__screen">
+                <img src="assets/sites/kemuel.webp" alt="" width="1280" height="800" loading="lazy" decoding="async">
+                <video muted loop playsinline preload="none" poster="assets/sites/kemuel.webp" width="1280" height="800" aria-label="Vídeo do site da Igreja Kemuel sendo navegado"><source data-src="assets/sites/kemuel.webm" type="video/webm"><source data-src="assets/sites/kemuel.mp4" type="video/mp4"></video>
+              </div>
+            </figure>
+            <div class="site-card__body">
+              <p class="caps site-card__type">Site institucional · Iguatu, CE</p>
+              <h3 id="site-kemuel-title">Igreja Kemuel</h3>
+              <p>Site completo para uma igreja: cultos, discipulado, materiais, blog e contribuição. Tem uma Bíblia interativa e as informações vêm de uma fonte única de dados, fácil de manter.</p>
+              <ul class="site-tags" aria-label="Destaques do projeto"><li class="badge">Bíblia interativa</li><li class="badge">Blog e materiais</li><li class="badge">Dados centralizados</li></ul>
+              <a class="button" href="https://igrejakemuel.com.br" target="_blank" rel="noopener" aria-label="Visitar o site da Igreja Kemuel, abre em nova aba">Visitar o site <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            </div>
+          </article>
+          <article class="site-card" data-rise aria-labelledby="site-plataforma-title">
+            <figure class="browser-frame" data-site-video>
+              <div class="browser-frame__bar" aria-hidden="true"><span class="browser-frame__dots"><i></i><i></i><i></i></span><span class="browser-frame__url">painel privado</span></div>
+              <div class="browser-frame__screen">
+                <img src="assets/sites/plataforma.webp" alt="" width="1280" height="800" loading="lazy" decoding="async">
+                <video muted loop playsinline preload="none" poster="assets/sites/plataforma.webp" width="1280" height="800" aria-label="Vídeo da plataforma financeira privada sendo navegada, com nomes e números fictícios"><source data-src="assets/sites/plataforma.webm" type="video/webm"><source data-src="assets/sites/plataforma.mp4" type="video/mp4"></video>
+              </div>
+            </figure>
+            <div class="site-card__body">
+              <p class="caps site-card__type">Plataforma interna · acesso restrito</p>
+              <h3 id="site-plataforma-title">Plataforma financeira privada</h3>
+              <p>Painéis financeiros para uma operação com vários experts e sócios. Login com perfis e permissões, dados lidos direto da planilha por uma API protegida e leitura do mês pronta para decisão. O navegador nunca recebe as chaves.</p>
+              <ul class="site-tags" aria-label="Destaques do projeto"><li class="badge">Login e permissões</li><li class="badge">Dados em tempo real</li><li class="badge">90 testes automatizados</li></ul>
+              <p class="site-seal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Plataforma privada · acesso só para clientes</p>
+            </div>
+          </article>
+          <article class="site-card" data-rise aria-labelledby="site-portfolio-title">
+            <figure class="browser-frame" data-site-video>
+              <div class="browser-frame__bar" aria-hidden="true"><span class="browser-frame__dots"><i></i><i></i><i></i></span><span class="browser-frame__url">alissonsegecs.com.br/portfolio</span></div>
+              <div class="browser-frame__screen">
+                <img src="assets/sites/portfolio.webp" alt="" width="1280" height="800" loading="lazy" decoding="async">
+                <video muted loop playsinline preload="none" poster="assets/sites/portfolio.webp" width="1280" height="800" aria-label="Vídeo deste portfólio sendo navegado"><source data-src="assets/sites/portfolio.webm" type="video/webm"><source data-src="assets/sites/portfolio.mp4" type="video/mp4"></video>
+              </div>
+            </figure>
+            <div class="site-card__body">
+              <p class="caps site-card__type">Site pessoal · você está nele</p>
+              <h3 id="site-portfolio-title">Este portfólio</h3>
+              <p>Design system próprio, vídeo no topo criado a partir de uma foto, animações que respeitam quem prefere menos movimento e uma pausa geral para tudo que se mexe.</p>
+              <ul class="site-tags" aria-label="Destaques do projeto"><li class="badge">Design system próprio</li><li class="badge">Movimento acessível</li><li class="badge">Sem build</li></ul>
+              <a class="button" href="#inicio">Voltar ao topo <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="skills ds-group" id="habilidades" aria-labelledby="skills-title" tabindex="-1">
       <div class="section-inner">
-        <div class="ds-top caps" data-rise><span>04 / HABILIDADES</span><span>O QUE EU LEVO PARA O SEU LANÇAMENTO</span></div>
+        <div class="ds-top caps" data-rise><span>05 / HABILIDADES</span><span>O QUE EU LEVO PARA O SEU LANÇAMENTO</span></div>
         <header class="ds-head">
           <h2 class="skills-title" id="skills-title" data-lines-reveal><span class="line-mask" style="--delay:90ms"><span>Seis habilidades.</span></span> <span class="line-mask" style="--delay:200ms"><span><em>Um só lançamento.</em></span></span></h2>
           <p class="scroll-reveal" data-rise style="--delay:240ms">Em vez de um especialista isolado em uma etapa, alguém que conecta as áreas que normalmente ficam espalhadas entre várias pessoas.</p>
@@ -1441,7 +1613,7 @@
 
     <section class="method ds-group" id="metodo" aria-labelledby="method-title" tabindex="-1">
       <div class="section-inner">
-        <div class="ds-top caps" data-rise><span>05 / COMO EU TRABALHO</span><span>DA COPY À OPERAÇÃO</span></div>
+        <div class="ds-top caps" data-rise><span>06 / COMO EU TRABALHO</span><span>DA COPY À OPERAÇÃO</span></div>
         <header class="ds-head" data-rise style="--delay:90ms"><h2 id="method-title"><span>A copy é uma alavanca dentro de uma campanha.</span><em>Mas é preciso avaliar todas as outras alavancas com estratégia e experiência.</em></h2></header>
         <div class="method-layout">
           <div class="method-left" data-rise style="--delay:180ms">
@@ -1514,7 +1686,7 @@
       <div class="wrap">
         <header class="about-top" data-rise>
           <h2 id="about-title">Entrei pela copy.<em>Mas percebi que não era o suficiente.</em></h2>
-          <p class="caps">06 / SOBRE · DA COPY À OPERAÇÃO</p>
+          <p class="caps">07 / SOBRE · DA COPY À OPERAÇÃO</p>
         </header>
         <div class="about-composition">
           <figure class="about-photo about-photo--portrait" data-rise style="--delay:90ms">
@@ -1573,6 +1745,39 @@
       </div>
     </section>
 
+    <section class="lessons ds-group" id="aulas" aria-labelledby="lessons-title" tabindex="-1">
+      <div class="section-inner">
+        <div class="ds-top caps" data-rise><span>08 / AULAS / YOUTUBE</span><span>AULAS COMPLETAS, GRAVADAS</span></div>
+        <header class="ds-head">
+          <h2 class="lessons-title" id="lessons-title" data-lines-reveal><span class="line-mask" style="--delay:90ms"><span>Eu ensino o que faço.</span></span> <span class="line-mask" style="--delay:200ms"><span><em>Sem edição, direto ao ponto.</em></span></span></h2>
+          <p data-rise style="--delay:240ms">Aulas gravadas para quem trabalha com lançamentos e vendas.</p>
+        </header>
+        <div class="lessons-layout">
+          <div class="lesson-player" data-rise>
+            <!-- O iframe do YouTube só é criado depois do clique em reproduzir. -->
+            <div class="lesson-player__frame" data-lesson-frame>
+              <img class="lesson-player__cover" data-lesson-cover src="https://i.ytimg.com/vi/OFvRgrIOJxo/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/OFvRgrIOJxo/hqdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+              <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="caps">Assistir à aula</span></button>
+            </div>
+            <div class="lesson-player__meta"><p class="caps" data-lesson-meta>06/11/2026 · 39 min</p><p class="lesson-player__title" data-lesson-title aria-live="polite">Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho</p></div>
+          </div>
+          <div class="lesson-side" data-rise style="--delay:120ms">
+            <ul class="lesson-list" aria-label="Escolha a aula">
+              <li><button class="lesson-card" type="button" aria-pressed="true" data-lesson="OFvRgrIOJxo" data-meta="06/11/2026 · 39 min" data-title="Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho">
+                <img src="https://i.ytimg.com/vi/OFvRgrIOJxo/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/OFvRgrIOJxo/hqdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <span class="lesson-card__body"><span class="caps">06/11/2026 · 39 min</span><strong>Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho</strong><span class="lesson-card__summary">As diferenças entre os dois modelos de lançamento, etapa por etapa, da venda do ingresso à abertura do carrinho.</span></span>
+              </button></li>
+              <li><button class="lesson-card" type="button" aria-pressed="false" data-lesson="lqlG2EpRzDk" data-meta="14/10/2026 · 31 min" data-title="Como escrevo as copies de alta conversão de e-mail e cold call para prospecção B2B">
+                <img src="https://i.ytimg.com/vi/lqlG2EpRzDk/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/lqlG2EpRzDk/hqdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <span class="lesson-card__body"><span class="caps">14/10/2026 · 31 min</span><strong>Como escrevo as copies de alta conversão de e-mail e cold call para prospecção B2B</strong><span class="lesson-card__summary">Aula gravada para a RP Trader: como estruturo e-mails frios e roteiros de ligação para prospecção B2B.</span></span>
+              </button></li>
+            </ul>
+            <a class="button lesson-channel" href="https://www.youtube.com/@alissonsegecs5304" target="_blank" rel="noopener" aria-label="Ver o canal no YouTube, abre em nova aba">Ver o canal <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <div class="closing-field" id="closing-field">
       <div class="closing-field__backdrop" aria-hidden="true">
         <div class="field-bloom field-bloom--electric"></div><div class="field-bloom field-bloom--mint"></div>
@@ -1592,7 +1797,7 @@
       </div>
       <section class="faq ds-group" id="perguntas" aria-labelledby="faq-title" tabindex="-1">
         <div class="section-inner">
-          <div class="ds-top caps" data-rise><span>07 / PERGUNTAS</span><span>ANTES DA PRIMEIRA CONVERSA</span></div>
+          <div class="ds-top caps" data-rise><span>09 / PERGUNTAS</span><span>ANTES DA PRIMEIRA CONVERSA</span></div>
           <header class="faq-head">
             <h2 class="section-title" id="faq-title" data-lines-reveal><span class="line-mask" style="--delay:90ms"><span>Respostas diretas</span></span><span class="line-mask" style="--delay:200ms"><span><em>para decidir com calma.</em></span></span></h2>
             <p data-rise style="--delay:350ms">O que costuma travar a decisão de chamar alguém para cuidar do lançamento.</p>
@@ -1637,7 +1842,7 @@
     </section>
       <section class="contact closing ds-group" id="contato" aria-labelledby="contact-title" tabindex="-1">
         <div class="section-inner">
-          <div class="ds-top caps" data-rise><span>08 / CONTATO</span><span>ATENDIMENTO REMOTO EM TODO O BRASIL</span></div>
+          <div class="ds-top caps" data-rise><span>10 / CONTATO</span><span>ATENDIMENTO REMOTO EM TODO O BRASIL</span></div>
           <div class="closing-layout">
           <div class="closing-content">
             <p class="eyebrow caps closing-eyebrow" data-rise>PRÓXIMO PASSO</p>
@@ -1699,6 +1904,7 @@
       let userPaused = false;
       let syncMethodMotion = () => {};
       let syncAboutMotion = () => {};
+      let syncSitesMotion = () => {};
       let duration = 0, metadataReady = false, failed = false;
       let compositionFrame = 0, heroStart = 0, heroHeight = 1;
       const heroSource = video.querySelector('source'), heroBloom = $('.hero-bloom');
@@ -1855,6 +2061,7 @@
         if (!proximityAllowed()) { resetSkillsProximity(); faqProximity.reset(); }
         syncMethodMotion();
         syncAboutMotion();
+        syncSitesMotion();
       }
       function drawRing() {
         ringFrame = 0;
@@ -1919,7 +2126,7 @@
         const loops = new IntersectionObserver(entries => entries.forEach(entry => {
           entry.target.classList.toggle('motion-offscreen', !entry.isIntersecting);
         }), {rootMargin:'100px'});
-        document.querySelectorAll('.scene,.signal-strip,.results,.projects,.case-media--book,.skills,.method,.about,.faq,.closing-field,.contact,.fold-cta,.audience,.audience-gallery,.audience-card').forEach(node => loops.observe(node));
+        document.querySelectorAll('.scene,.signal-strip,.results,.projects,.case-media--book,.skills,.method,.about,.faq,.closing-field,.contact,.fold-cta,.audience,.audience-gallery,.audience-card,.sites,.lessons').forEach(node => loops.observe(node));
         // A reprodução usa a viewport real, sem a margem dos loops decorativos.
         const playbackObserver = new IntersectionObserver(entries => {
           heroVisible = entries[0].isIntersecting;
@@ -2000,6 +2207,88 @@
           return syncPlayerMotion;
         });
         syncAboutMotion = () => players.forEach(sync => sync());
+      })();
+      // Vídeos dos sites: carregam e tocam só com o card visível; pausa global e movimento reduzido mantêm o poster.
+      (() => {
+        const players = Array.from(document.querySelectorAll('[data-site-video]')).map(frame => {
+          const clip = frame.querySelector('video');
+          let visible = false, unavailable = false, request = null;
+          clip.muted = true; clip.defaultMuted = true;
+          const allowed = () => visible && !unavailable && !userPaused && !reduced.matches && !document.hidden && !previewMode;
+          const sync = () => {
+            if (!allowed()) { clip.pause(); frame.classList.remove('is-playing'); return; }
+            if (clip.preload === 'none') {
+              clip.querySelectorAll('source').forEach(source => { source.src = source.dataset.src; });
+              clip.preload = 'auto'; clip.load();
+            }
+            if (clip.readyState < 2 || !clip.paused || request) return;
+            try {
+              request = Promise.resolve(clip.play()).then(() => { if (!allowed()) clip.pause(); })
+                .catch(() => {}).finally(() => { request = null; });
+            } catch {}
+          };
+          clip.addEventListener('loadeddata', sync);
+          clip.addEventListener('canplay', sync);
+          clip.addEventListener('playing', () => {
+            if (!allowed()) { clip.pause(); return; }
+            frame.classList.add('is-playing');
+          });
+          const sources = clip.querySelectorAll('source');
+          // Sem src, o <source> dispara error na seleção inicial; só conta como falha depois do carregamento.
+          sources[sources.length - 1].addEventListener('error', event => {
+            if (!event.target.hasAttribute('src')) return;
+            unavailable = true; clip.pause(); frame.classList.remove('is-playing');
+          });
+          if ('IntersectionObserver' in window) {
+            new IntersectionObserver(entries => {
+              visible = entries[0].isIntersecting && entries[0].intersectionRatio >= .25;
+              sync();
+            }, {threshold:[0,.25]}).observe(frame);
+          } else {
+            const update = () => { const r = frame.getBoundingClientRect(); visible = r.bottom > 0 && r.top < innerHeight; sync(); };
+            addEventListener('scroll', update, {passive:true}); addEventListener('resize', update, {passive:true}); update();
+          }
+          return sync;
+        });
+        syncSitesMotion = () => players.forEach(sync => sync());
+      })();
+      // Aulas: capa e botão primeiro; o iframe do youtube-nocookie entra somente após o clique.
+      (() => {
+        const section = $('#aulas'); if (!section) return;
+        const frame = section.querySelector('[data-lesson-frame]'), cover = section.querySelector('[data-lesson-cover]');
+        const playButton = section.querySelector('[data-lesson-play]');
+        const title = section.querySelector('[data-lesson-title]'), meta = section.querySelector('[data-lesson-meta]');
+        const cards = Array.from(section.querySelectorAll('[data-lesson]'));
+        let current = cards.find(card => card.getAttribute('aria-pressed') === 'true') || cards[0];
+        section.querySelectorAll('img[data-fallback]').forEach(img => {
+          const useFallback = () => { if (img.src !== img.dataset.fallback) img.src = img.dataset.fallback; };
+          img.addEventListener('error', useFallback);
+          // A capa ausente do YouTube pode chegar como imagem de 120 px.
+          img.addEventListener('load', () => { if (img.naturalWidth && img.naturalWidth < 200) useFallback(); });
+          if (img.complete && img.naturalWidth === 0 && img.currentSrc) useFallback();
+        });
+        const embed = id => {
+          const iframe = document.createElement('iframe');
+          iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+          iframe.title = 'Aula no YouTube: ' + current.dataset.title;
+          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          iframe.allowFullscreen = true; iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+          frame.querySelector('iframe')?.remove();
+          frame.appendChild(iframe); cover.hidden = true; playButton.hidden = true;
+          iframe.focus();
+        };
+        playButton.addEventListener('click', () => embed(current.dataset.lesson));
+        cards.forEach(card => card.addEventListener('click', () => {
+          if (card === current) return;
+          current = card;
+          cards.forEach(item => item.setAttribute('aria-pressed', String(item === card)));
+          const id = card.dataset.lesson;
+          title.textContent = card.dataset.title; meta.textContent = card.dataset.meta;
+          playButton.setAttribute('aria-label', 'Reproduzir a aula ' + card.dataset.title);
+          if (frame.querySelector('iframe')) { embed(id); return; }
+          cover.dataset.fallback = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
+          cover.src = 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
+        }));
       })();
       fine.addEventListener('change', syncMotionEffects);
       document.addEventListener('visibilitychange', syncMotionEffects);

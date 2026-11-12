@@ -13,3 +13,6 @@ dashboards/**/*.csv
 
 # Amostras locais com dados pessoais reais.
 .local/
+
+# Relatórios e quadros de revisão: ficam só no computador.
+relatorios/
