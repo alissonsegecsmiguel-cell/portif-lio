@@ -16,3 +16,4 @@ dashboards/**/*.csv
 
 # Relatórios e quadros de revisão: ficam só no computador.
 relatorios/
+referencias/

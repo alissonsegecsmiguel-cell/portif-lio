@@ -1,12 +1,14 @@
 # HANDOFF
 
-Atualizado em 12/11/2026 (America/Sao_Paulo).
+Atualizado em 04/12/2026 (America/Sao_Paulo).
 
 ## Publicação
 
 - 12/11/2026: dev integrada na main a pedido do usuário, com as seções Sites e Aulas.
 
 ## Estado do site
+
+- Reforço de proteção nas rotas do painel.
 
 - O portfólio em /portfolio permanece público.
 - O projeto é estático, com HTML, CSS e JavaScript em portfolio/index.html.

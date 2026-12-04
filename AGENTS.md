@@ -17,6 +17,8 @@ O fluxo de branch, handoff, commit, push e publicação segue a seção Passagem
 
 ## Passagem de contexto
 
+- Fila de tarefas: referencias/fila-portfolio/00-LEIA-PRIMEIRO.md (fora do Git). As regras permanentes do topo valem para toda tarefa.
+
 Estas regras substituem as orientações anteriores sobre visibilidade e autorização de push.
 
 - Repositório público. Nunca registrar no HANDOFF.md ou em qualquer arquivo: dados pessoais, financeiros, de clientes, credenciais, links ou IDs de planilhas privadas, falhas de segurança ou pendências sensíveis.
