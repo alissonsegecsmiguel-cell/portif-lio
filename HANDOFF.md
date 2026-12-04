@@ -38,6 +38,8 @@ Atualizado em 04/12/2026 (America/Sao_Paulo).
 
 ## Estrutura
 
+- portfolio/assets/artigo-blake-07352fa429c3.webp: gravura utilizada no card editorial do Sobre, com 41,5 KB.
+
 - portfolio/index.html: página principal do portfólio.
 - portfolio/assets/: imagens, vídeos, ícones e fontes utilizados pelo site.
 - portfolio/assets/sites/: vídeos e posters da seção Sites.
@@ -48,6 +50,9 @@ Atualizado em 04/12/2026 (America/Sao_Paulo).
 - relatorios/: material local de revisão, fora do Git e do deploy.
 
 ## Decisões de copy e design
+
+- O Sobre (08) inclui um card discreto após "Aprendi com", com o artigo "Por que Deus permite mal no mundo?", capa de William Blake e crédito preservado. O link abre o blog da Igreja Kemuel em nova aba.
+- O card editorial usa a superfície Paper, título Fraunces, imagem integral e link de texto. O componente está exemplificado no design system e foi revisado nas quatro larguras da fila.
 
 - Preservar a copy, a ordem dos cases e a hierarquia dos canais sociais aprovadas.
 - Manter os tokens, as fontes e as curvas de movimento do design system.
@@ -80,6 +85,10 @@ Atualizado em 04/12/2026 (America/Sao_Paulo).
 - Aplicar os próximos refinamentos de copy solicitados pelo usuário.
 - Planejar a evolução da área com login antes da implementação.
 - Preservar a aparência do portfólio nas revisões de código e nos testes responsivos.
+
+## Backlog
+
+- Conferir a prévia da dev com acesso à Vercel. Os ajustes de 04/12/2026 aguardam revisão na dev; a main permanece na publicação de 12/11/2026.
 
 ## Pendências que dependem de pessoas
 
