@@ -4,6 +4,7 @@ Atualizado em 04/12/2026 (America/Sao_Paulo).
 
 ## Publicação
 
+- 04/12/2026: dev integrada na main a pedido do usuário, com Aulas na segunda dobra, quatro vídeos, card editorial no Sobre e reforço de proteção nas rotas do painel. Publicação conferida no domínio público.
 - 12/11/2026: dev integrada na main a pedido do usuário, com as seções Sites e Aulas.
 
 ## Estado do site
@@ -12,7 +13,7 @@ Atualizado em 04/12/2026 (America/Sao_Paulo).
 
 - O portfólio em /portfolio permanece público.
 - O projeto é estático, com HTML, CSS e JavaScript em portfolio/index.html.
-- Sites e Aulas foram publicados na main em 12/11/2026. Os ajustes de 04/12/2026 permanecem na dev para revisão.
+- Sites e Aulas foram publicados na main em 12/11/2026. Os ajustes de 04/12/2026 também estão publicados na main.
 - A próxima evolução do painel será uma área com acesso por login.
 
 ## Sites
@@ -74,6 +75,7 @@ Atualizado em 04/12/2026 (America/Sao_Paulo).
 
 ## Validações desta entrega
 
+- A publicação de 04/12/2026 foi conferida em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390. Aulas, card editorial, imagens e navegação foram revisados no domínio público.
 - Prévia local em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390: sem rolagem horizontal, sem erros no console e sem recursos quebrados.
 - Nenhum iframe do YouTube antes do clique; troca de aula por clique e por teclado.
 - Vídeos dos sites tocam só quando visíveis; com a pausa global e o movimento reduzido, fica só o poster.
@@ -88,7 +90,7 @@ Atualizado em 04/12/2026 (America/Sao_Paulo).
 
 ## Backlog
 
-- Conferir a prévia da dev com acesso à Vercel. Os ajustes de 04/12/2026 aguardam revisão na dev; a main permanece na publicação de 12/11/2026.
+- Revisar os resumos das aulas e o texto editorial nos próximos refinamentos de copy.
 
 ## Pendências que dependem de pessoas
 
