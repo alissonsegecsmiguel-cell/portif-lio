@@ -12,12 +12,12 @@ Atualizado em 04/12/2026 (America/Sao_Paulo).
 
 - O portfólio em /portfolio permanece público.
 - O projeto é estático, com HTML, CSS e JavaScript em portfolio/index.html.
-- Esta entrega adiciona duas seções: Sites (04) e Aulas (08), publicadas na main em 12/11/2026.
+- Sites e Aulas foram publicados na main em 12/11/2026. Os ajustes de 04/12/2026 permanecem na dev para revisão.
 - A próxima evolução do painel será uma área com acesso por login.
 
 ## Sites
 
-- Seção #sites, entre Cases e Habilidades, com o link "Sites" no menu, entre Resultados e Habilidades.
+- Seção #sites (05), entre Cases e Habilidades, com o link "Sites" no menu, entre Resultados e Habilidades.
 - Quatro cards: Caderninho na Mão, Igreja Kemuel, Plataforma financeira privada e Este portfólio. O primeiro é o destaque.
 - Cada card tem um vídeo curto dentro de uma moldura de navegador. No computador, o lado do vídeo alterna; no celular, o vídeo fica em cima.
 - Vídeos em portfolio/assets/sites/: MP4 (H.264) e WebM (VP9), com 8 a 12 segundos, sem áudio e com até 1,5 MB cada, além de um poster WebP do primeiro quadro.
@@ -27,11 +27,14 @@ Atualizado em 04/12/2026 (America/Sao_Paulo).
 
 ## Aulas
 
-- Seção #aulas, entre Sobre e Perguntas.
+- Seção #aulas (02), logo após a faixa de experts e antes de Experiência em números. O menu tem "Aulas" logo após "Visão geral".
 - Player 16:9 com capa e botão de play. O iframe do YouTube (youtube-nocookie.com) só é criado depois do clique, já com autoplay.
-- Dois cards selecionáveis trocam o vídeo sem recarregar a página. A aula mais recente abre selecionada. O card ativo usa o token --electric.
+- Quatro cards selecionáveis trocam o vídeo sem recarregar a página, na ordem fixa: LiWZwOIjvtI, OFvRgrIOJxo, GJlZF48zVc0 e lqlG2EpRzDk. O primeiro abre selecionado. O card ativo usa o token --electric.
+- No desktop, o player ocupa cerca de dois terços da grade e a lista compacta fica à direita. No celular, o player vem antes da lista. Título e resumo ativos aparecem abaixo do player; somente o card selecionado mostra resumo na lista.
+- A aula de sites mostra o link "Veja os sites que construí" para #sites. A capa principal carrega sem lazy; as miniaturas continuam lazy. O iframe permanece ausente até reproduzir.
+- Datas e durações das duas aulas novas foram conferidas no YouTube. Pausa global e movimento reduzido suspendem os efeitos; o exemplo compacto foi incluído no design system.
 - Botão "Ver o canal" para o canal do YouTube, em nova aba.
-- Os resumos das duas aulas aguardam revisão do autor.
+- Os resumos das aulas aguardam revisão do autor.
 
 ## Estrutura
 
@@ -51,7 +54,7 @@ Atualizado em 04/12/2026 (America/Sao_Paulo).
 - Preservar os ajustes de primeira dobra mobile, o carrossel de clientes e os botões de contato.
 - Manter a pausa global de animações e a preferência por movimento reduzido.
 - A futura área com login seguirá o mesmo design system.
-- Numeração das seções: 02 Experiência, 03 Cases, 04 Sites, 05 Habilidades, 06 Como eu trabalho, 07 Sobre, 08 Aulas, 09 Perguntas, 10 Contato.
+- Numeração das seções: 02 Aulas, 03 Experiência, 04 Cases, 05 Sites, 06 Habilidades, 07 Como eu trabalho, 08 Sobre, 09 Perguntas, 10 Contato.
 - Os botões dos sites usam o estilo secundário, para manter o WhatsApp como único CTA primário.
 
 ## Decisões registradas

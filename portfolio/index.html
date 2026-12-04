@@ -1156,6 +1156,41 @@
       .lesson-side .button{width:100%}
     }
     @media(prefers-reduced-motion:reduce){.browser-frame__screen video{display:none}:is(.sites-title,.lessons-title) .line-mask>span{animation:none!important;opacity:1!important;transform:none!important}.lesson-player__cover{transition:none}}
+
+    /* Aulas na segunda dobra: player em destaque e seleção compacta. */
+    .lessons.ds-group{padding-block:28px 36px}
+    .lessons.ds-group::before{animation:none}
+    .lessons .ds-top{padding-bottom:14px;margin-bottom:20px}
+    .lessons .ds-head{grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:24px;margin-bottom:24px}
+    .lessons .ds-head h2{font-size:clamp(30px,3vw,44px);line-height:1.08;letter-spacing:-.055em}
+    .lessons .ds-head em{font-style:italic}
+    .lessons-layout{grid-template-columns:minmax(0,1.85fr) minmax(0,1fr)}
+    .lesson-player__meta{gap:8px;padding-top:16px}
+    .lesson-player__meta .caps{font-size:10px}
+    .lesson-player__title{font-size:clamp(19px,1.7vw,25px)}
+    .lesson-player__summary{max-width:68ch;font:400 14px/1.65 var(--font-ui);color:var(--muted)}
+    .lesson-list{grid-template-columns:1fr;gap:10px}
+    .lesson-card{grid-template-columns:104px minmax(0,1fr);gap:12px;padding:12px;border-radius:14px;transition:transform .4s var(--ease)}
+    .lesson-card:hover{transform:translateY(-2px)}
+    .lesson-card strong{font-size:13px;line-height:1.45}
+    .lesson-card__body{gap:5px}
+    .lesson-card__summary{display:none;font-size:12px;line-height:1.6}
+    .lesson-card[aria-pressed="true"] .lesson-card__summary{display:block}
+    .lesson-card img{border-radius:7px}
+    .lesson-side{gap:16px}
+    .lesson-sites{justify-self:start;color:var(--signal);font:500 13px/1.6 var(--font-ui);text-underline-offset:4px}
+    .lesson-play__icon{transition:transform .4s var(--ease)}
+    :is(html.motion-paused,html.motion-reduced) .lessons :is(.lesson-card,.lesson-play__icon,.lesson-player__cover){transition:none;transform:none}
+    @media(max-width:1100px){.lesson-card{grid-template-columns:88px minmax(0,1fr);gap:10px;padding:10px}.lessons .ds-head{gap:24px}}
+    @media(max-width:800px){
+      .lessons .ds-head,.lessons-layout{grid-template-columns:1fr;gap:20px}
+      .lessons .ds-head h2{font-size:clamp(30px,5vw,40px)}
+      .lessons .ds-head p{max-width:52ch}
+      .lesson-card{grid-template-columns:120px minmax(0,1fr);padding:12px;gap:14px;min-height:80px}
+      .lesson-side{justify-items:stretch}.lesson-channel{justify-self:start}
+    }
+    @media(max-width:430px){.lessons .ds-head h2{font-size:30px}.lesson-card{grid-template-columns:112px minmax(0,1fr);gap:12px}.lesson-card strong{font-size:12px}.lesson-card__body .caps{font-size:9px}.lesson-player__summary{font-size:13px}}
+    @media(prefers-reduced-motion:reduce){.lessons :is(.lesson-card,.lesson-play__icon,.lesson-player__cover){transition:none;transform:none!important}}
   </style>
 </head>
 <body id="top">
@@ -1164,7 +1199,7 @@
   <header class="nav">
     <nav class="nav-inner wrap" aria-label="Navegação principal">
       <a class="brand" href="#inicio" aria-label="Alisson Segecs / início"><svg class="brand-symbol icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 19 4-11 5-5 7 7-5 5-11 4Zm0 0 7-7m-3-4 7 7m-4-13 10 10"/><circle cx="13" cy="11" r="1.5"/></svg><span>Alisson Segecs<span class="editorial">.</span></span></a>
-      <div class="nav-capsule"><a href="#inicio" aria-current="location">Visão geral</a><a href="#resultados">Resultados</a><a href="#sites">Sites</a><a href="#habilidades">Habilidades</a><a href="#materiais">Materiais</a><a href="#contato">Contato</a></div>
+      <div class="nav-capsule"><a href="#inicio" aria-current="location">Visão geral</a><a href="#aulas">Aulas</a><a href="#resultados">Resultados</a><a href="#sites">Sites</a><a href="#habilidades">Habilidades</a><a href="#materiais">Materiais</a><a href="#contato">Contato</a></div>
       <div class="nav-right"><a class="nav-contact" href="#contato">Vamos conversar <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
       <button class="button button-icon button-sm" type="button" data-motion-toggle aria-pressed="false" aria-label="Pausar animações"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path data-pause-icon d="M8 5v14M16 5v14"/></svg></button></div>
     </nav>
@@ -1222,9 +1257,50 @@
         <a class="expert-link" href="https://www.instagram.com/saradodepoisdos40/" target="_blank" rel="noopener noreferrer" tabindex="-1"><img src="assets/experts/saradodepoisdos40.jpg" alt="" width="100" height="100" decoding="async" fetchpriority="low"><span class="expert-copy"><span class="expert-name">Edmar Lopes</span><span class="expert-handle">@saradodepoisdos40</span></span></a>
       </div>
     </div></section>
+    <section class="lessons ds-group" id="aulas" aria-labelledby="lessons-title" tabindex="-1">
+      <div class="section-inner">
+        <div class="ds-top caps" data-rise><span>02 / AULAS</span><span>NO YOUTUBE, SEM EDIÇÃO</span></div>
+        <header class="ds-head">
+          <h2 class="lessons-title" id="lessons-title" data-lines-reveal><span class="line-mask" style="--delay:90ms"><span>Antes de conversar, veja como eu penso.</span></span> <span class="line-mask" style="--delay:200ms"><span><em>Aulas completas, gravadas sem edição.</em></span></span></h2>
+          <p data-rise style="--delay:240ms">Lançamento pago, operação e sites com IA, explicados do jeito que eu faço no dia a dia.</p>
+        </header>
+        <div class="lessons-layout">
+          <div class="lesson-player" data-rise>
+            <!-- O iframe do YouTube só é criado depois do clique em reproduzir. -->
+            <div class="lesson-player__frame" data-lesson-frame>
+              <img class="lesson-player__cover" data-lesson-cover src="https://i.ytimg.com/vi/LiWZwOIjvtI/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/LiWZwOIjvtI/hqdefault.jpg" alt="" width="1280" height="720" decoding="async">
+              <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Tudo que um gestor de projetos pode te ensinar sobre lançamento pago"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="caps">Assistir à aula</span></button>
+            </div>
+            <div class="lesson-player__meta"><p class="caps" data-lesson-meta>03/12/2026 · 97 min</p><h3 class="lesson-player__title" data-lesson-title aria-live="polite">Tudo que um gestor de projetos pode te ensinar sobre lançamento pago</h3><p class="lesson-player__summary" data-lesson-summary>O lançamento pago pelo olhar de quem organiza a operação, do planejamento ao carrinho.</p><a class="lesson-sites" data-lesson-sites href="#sites" hidden>Veja os sites que construí <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <div class="lesson-side" data-rise style="--delay:120ms">
+            <ul class="lesson-list" aria-label="Escolha a aula">
+              <li><button class="lesson-card" type="button" aria-pressed="true" data-lesson="LiWZwOIjvtI" data-meta="03/12/2026 · 97 min" data-title="Tudo que um gestor de projetos pode te ensinar sobre lançamento pago" data-summary="O lançamento pago pelo olhar de quem organiza a operação, do planejamento ao carrinho.">
+                <img src="https://i.ytimg.com/vi/LiWZwOIjvtI/mqdefault.jpg" data-fallback="https://i.ytimg.com/vi/LiWZwOIjvtI/hqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">
+                <span class="lesson-card__body"><span class="caps">03/12/2026 · 97 min</span><strong>Tudo que um gestor de projetos pode te ensinar sobre lançamento pago</strong><span class="lesson-card__summary">O lançamento pago pelo olhar de quem organiza a operação, do planejamento ao carrinho.</span></span>
+              </button></li>
+              <li><button class="lesson-card" type="button" aria-pressed="false" data-lesson="OFvRgrIOJxo" data-meta="06/11/2026 · 39 min" data-title="Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho" data-summary="As diferenças entre os dois modelos de lançamento, etapa por etapa, da venda do ingresso à abertura do carrinho.">
+                <img src="https://i.ytimg.com/vi/OFvRgrIOJxo/mqdefault.jpg" data-fallback="https://i.ytimg.com/vi/OFvRgrIOJxo/hqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">
+                <span class="lesson-card__body"><span class="caps">06/11/2026 · 39 min</span><strong>Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho</strong><span class="lesson-card__summary">As diferenças entre os dois modelos de lançamento, etapa por etapa, da venda do ingresso à abertura do carrinho.</span></span>
+              </button></li>
+              <li><button class="lesson-card" type="button" aria-pressed="false" data-lesson="GJlZF48zVc0" data-meta="25/11/2026 · 81 min" data-title="Site com IA do zero ao ar: Claude Code, Codex, VS Code e Vercel" data-summary="Como eu construo e publico um site com IA, do primeiro arquivo ao domínio no ar." data-sites="true">
+                <img src="https://i.ytimg.com/vi/GJlZF48zVc0/mqdefault.jpg" data-fallback="https://i.ytimg.com/vi/GJlZF48zVc0/hqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">
+                <span class="lesson-card__body"><span class="caps">25/11/2026 · 81 min</span><strong>Site com IA do zero ao ar: Claude Code, Codex, VS Code e Vercel</strong><span class="lesson-card__summary">Como eu construo e publico um site com IA, do primeiro arquivo ao domínio no ar.</span></span>
+              </button></li>
+              <li><button class="lesson-card" type="button" aria-pressed="false" data-lesson="lqlG2EpRzDk" data-meta="14/10/2026 · 31 min" data-title="Como escrevo as copies de alta conversão de e-mail e cold call para prospecção B2B" data-summary="Aula gravada para a RP Trader: como estruturo e-mails frios e roteiros de ligação para prospecção B2B.">
+                <img src="https://i.ytimg.com/vi/lqlG2EpRzDk/mqdefault.jpg" data-fallback="https://i.ytimg.com/vi/lqlG2EpRzDk/hqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">
+                <span class="lesson-card__body"><span class="caps">14/10/2026 · 31 min</span><strong>Como escrevo as copies de alta conversão de e-mail e cold call para prospecção B2B</strong><span class="lesson-card__summary">Aula gravada para a RP Trader: como estruturo e-mails frios e roteiros de ligação para prospecção B2B.</span></span>
+              </button></li>
+            </ul>
+            <a class="button lesson-channel" href="https://www.youtube.com/@alissonsegecs5304" target="_blank" rel="noopener" aria-label="Ver o canal no YouTube, abre em nova aba">Ver o canal <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="results" id="resultados" aria-labelledby="results-title" tabindex="-1">
       <div class="wrap">
-        <div class="section-top caps" data-rise><span>02 / Experiência em números</span><span>Copy · Gestão · Estratégia</span></div>
+        <div class="section-top caps" data-rise><span>03 / Experiência em números</span><span>Copy · Gestão · Estratégia</span></div>
         <h2 class="sr-only" id="results-title">Experiência em lançamentos e projetos perpétuos</h2>
         <div class="results-layout results-layout--summary">
           <div class="results-monitor" id="results-monitor" data-rise>
@@ -1261,7 +1337,7 @@
       <div class="cases-intro">
         <div class="wrap">
           <header class="cases-heading" data-rise>
-            <h2 id="cases-title"><span class="font-fraunces">03/</span> <span>CASES</span></h2>
+            <h2 id="cases-title"><span class="font-fraunces">04/</span> <span>CASES</span></h2>
           </header>
         </div>
       </div>
@@ -1486,7 +1562,7 @@
 
     <section class="sites ds-group" id="sites" aria-labelledby="sites-title" tabindex="-1">
       <div class="section-inner">
-        <div class="ds-top caps" data-rise><span>04 / SITES</span><span>DESIGN, CÓDIGO E TESTES</span></div>
+        <div class="ds-top caps" data-rise><span>05 / SITES</span><span>DESIGN, CÓDIGO E TESTES</span></div>
         <header class="ds-head">
           <h2 class="sites-title" id="sites-title" data-lines-reveal><span class="line-mask" style="--delay:90ms"><span>Também construo as páginas.</span></span> <span class="line-mask" style="--delay:200ms"><span><em>Do design ao código.</em></span></span></h2>
           <p data-rise style="--delay:240ms">Quatro projetos recentes, com design system próprio, testes automatizados e atenção total ao celular.</p>
@@ -1562,7 +1638,7 @@
 
     <section class="skills ds-group" id="habilidades" aria-labelledby="skills-title" tabindex="-1">
       <div class="section-inner">
-        <div class="ds-top caps" data-rise><span>05 / HABILIDADES</span><span>O QUE EU LEVO PARA O SEU LANÇAMENTO</span></div>
+        <div class="ds-top caps" data-rise><span>06 / HABILIDADES</span><span>O QUE EU LEVO PARA O SEU LANÇAMENTO</span></div>
         <header class="ds-head">
           <h2 class="skills-title" id="skills-title" data-lines-reveal><span class="line-mask" style="--delay:90ms"><span>Seis habilidades.</span></span> <span class="line-mask" style="--delay:200ms"><span><em>Um só lançamento.</em></span></span></h2>
           <p class="scroll-reveal" data-rise style="--delay:240ms">Em vez de um especialista isolado em uma etapa, alguém que conecta as áreas que normalmente ficam espalhadas entre várias pessoas.</p>
@@ -1613,7 +1689,7 @@
 
     <section class="method ds-group" id="metodo" aria-labelledby="method-title" tabindex="-1">
       <div class="section-inner">
-        <div class="ds-top caps" data-rise><span>06 / COMO EU TRABALHO</span><span>DA COPY À OPERAÇÃO</span></div>
+        <div class="ds-top caps" data-rise><span>07 / COMO EU TRABALHO</span><span>DA COPY À OPERAÇÃO</span></div>
         <header class="ds-head" data-rise style="--delay:90ms"><h2 id="method-title"><span>A copy é uma alavanca dentro de uma campanha.</span><em>Mas é preciso avaliar todas as outras alavancas com estratégia e experiência.</em></h2></header>
         <div class="method-layout">
           <div class="method-left" data-rise style="--delay:180ms">
@@ -1686,7 +1762,7 @@
       <div class="wrap">
         <header class="about-top" data-rise>
           <h2 id="about-title">Entrei pela copy.<em>Mas percebi que não era o suficiente.</em></h2>
-          <p class="caps">07 / SOBRE · DA COPY À OPERAÇÃO</p>
+          <p class="caps">08 / SOBRE · DA COPY À OPERAÇÃO</p>
         </header>
         <div class="about-composition">
           <figure class="about-photo about-photo--portrait" data-rise style="--delay:90ms">
@@ -1741,39 +1817,6 @@
             <li><strong>Leandro Ladeira</strong><span class="caps">Venda Todo Santo Dia</span></li>
             <li><strong>Pedro Sobral</strong><span class="caps">Comunidade Sobral</span></li>
           </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="lessons ds-group" id="aulas" aria-labelledby="lessons-title" tabindex="-1">
-      <div class="section-inner">
-        <div class="ds-top caps" data-rise><span>08 / AULAS / YOUTUBE</span><span>AULAS COMPLETAS, GRAVADAS</span></div>
-        <header class="ds-head">
-          <h2 class="lessons-title" id="lessons-title" data-lines-reveal><span class="line-mask" style="--delay:90ms"><span>Eu ensino o que faço.</span></span> <span class="line-mask" style="--delay:200ms"><span><em>Sem edição, direto ao ponto.</em></span></span></h2>
-          <p data-rise style="--delay:240ms">Aulas gravadas para quem trabalha com lançamentos e vendas.</p>
-        </header>
-        <div class="lessons-layout">
-          <div class="lesson-player" data-rise>
-            <!-- O iframe do YouTube só é criado depois do clique em reproduzir. -->
-            <div class="lesson-player__frame" data-lesson-frame>
-              <img class="lesson-player__cover" data-lesson-cover src="https://i.ytimg.com/vi/OFvRgrIOJxo/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/OFvRgrIOJxo/hqdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
-              <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="caps">Assistir à aula</span></button>
-            </div>
-            <div class="lesson-player__meta"><p class="caps" data-lesson-meta>06/11/2026 · 39 min</p><p class="lesson-player__title" data-lesson-title aria-live="polite">Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho</p></div>
-          </div>
-          <div class="lesson-side" data-rise style="--delay:120ms">
-            <ul class="lesson-list" aria-label="Escolha a aula">
-              <li><button class="lesson-card" type="button" aria-pressed="true" data-lesson="OFvRgrIOJxo" data-meta="06/11/2026 · 39 min" data-title="Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho">
-                <img src="https://i.ytimg.com/vi/OFvRgrIOJxo/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/OFvRgrIOJxo/hqdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                <span class="lesson-card__body"><span class="caps">06/11/2026 · 39 min</span><strong>Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho</strong><span class="lesson-card__summary">As diferenças entre os dois modelos de lançamento, etapa por etapa, da venda do ingresso à abertura do carrinho.</span></span>
-              </button></li>
-              <li><button class="lesson-card" type="button" aria-pressed="false" data-lesson="lqlG2EpRzDk" data-meta="14/10/2026 · 31 min" data-title="Como escrevo as copies de alta conversão de e-mail e cold call para prospecção B2B">
-                <img src="https://i.ytimg.com/vi/lqlG2EpRzDk/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/lqlG2EpRzDk/hqdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
-                <span class="lesson-card__body"><span class="caps">14/10/2026 · 31 min</span><strong>Como escrevo as copies de alta conversão de e-mail e cold call para prospecção B2B</strong><span class="lesson-card__summary">Aula gravada para a RP Trader: como estruturo e-mails frios e roteiros de ligação para prospecção B2B.</span></span>
-              </button></li>
-            </ul>
-            <a class="button lesson-channel" href="https://www.youtube.com/@alissonsegecs5304" target="_blank" rel="noopener" aria-label="Ver o canal no YouTube, abre em nova aba">Ver o canal <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
-          </div>
         </div>
       </div>
     </section>
@@ -2258,6 +2301,7 @@
         const frame = section.querySelector('[data-lesson-frame]'), cover = section.querySelector('[data-lesson-cover]');
         const playButton = section.querySelector('[data-lesson-play]');
         const title = section.querySelector('[data-lesson-title]'), meta = section.querySelector('[data-lesson-meta]');
+        const summary = section.querySelector('[data-lesson-summary]'), sitesLink = section.querySelector('[data-lesson-sites]');
         const cards = Array.from(section.querySelectorAll('[data-lesson]'));
         let current = cards.find(card => card.getAttribute('aria-pressed') === 'true') || cards[0];
         section.querySelectorAll('img[data-fallback]').forEach(img => {
@@ -2284,6 +2328,7 @@
           cards.forEach(item => item.setAttribute('aria-pressed', String(item === card)));
           const id = card.dataset.lesson;
           title.textContent = card.dataset.title; meta.textContent = card.dataset.meta;
+          summary.textContent = card.dataset.summary; sitesLink.hidden = card.dataset.sites !== 'true';
           playButton.setAttribute('aria-label', 'Reproduzir a aula ' + card.dataset.title);
           if (frame.querySelector('iframe')) { embed(id); return; }
           cover.dataset.fallback = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
