@@ -67,9 +67,9 @@ Atualizado em 09/12/2026 (America/Sao_Paulo).
 ## Decisões registradas
 
 - O repositório é público. Versionar apenas conteúdo apropriado para leitura pública.
-- Todo trabalho ocorre na branch dev. Se ela não existir, criar a partir da main, respeitando uma eventual dev já existente no origin.
-- Ao final de cada tarefa, atualizar este handoff, revisar os commits ainda não enviados, fazer commit e push da dev depois de confirmar que seu conteúdo é adequado para publicação no GitHub.
-- Não fazer merge nem push na main sem o usuário escrever "publica". Quando isso ocorrer, integrar dev na main e registrar a publicação neste arquivo.
+- 04/12/2026: Todo trabalho na branch main. Commit e push em origin/main ao final de cada tarefa. Cada push publica o site; confirmar o deploy e revisar no site publicado. A branch dev não é mais usada.
+- Ao final de cada tarefa, atualizar este handoff, revisar o conteúdo e as mensagens dos commits ainda não enviados e publicar somente conteúdo adequado para leitura pública.
+- Registrar a publicação no HANDOFF no commit seguinte, sem criar um commit somente para esse registro.
 - Manter os documentos auxiliares, portfolio/referenciais/ e relatorios/ fora do deploy pelas regras de .vercelignore.
 - Preservar as alterações do usuário e descrever com precisão apenas mudanças e validações apropriadas para este documento público.
 - Vídeos de projetos privados usam somente dados fictícios e nomes genéricos, conferidos quadro a quadro antes do uso.
