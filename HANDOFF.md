@@ -4,6 +4,7 @@ Atualizado em 09/12/2026 (America/Sao_Paulo).
 
 ## Publicação
 
+- 09/12/2026: publicados dois destaques de Aulas, três aulas complementares, o ajuste do nome no Sobre e o fluxo de trabalho direto na main. Conferidos no domínio público, com revisão dos controles durante a reprodução.
 - 04/12/2026: dev integrada na main a pedido do usuário, com Aulas na segunda dobra, quatro vídeos, card editorial no Sobre e reforço de proteção nas rotas do painel. Publicação conferida no domínio público.
 - 12/11/2026: dev integrada na main a pedido do usuário, com as seções Sites e Aulas.
 
@@ -35,6 +36,7 @@ Atualizado em 09/12/2026 (America/Sao_Paulo).
 - Cada aula toca no seu lugar. O iframe youtube-nocookie só é criado depois do clique, com autoplay; iniciar outra aula remove o iframe anterior e restaura sua capa. A seleção antiga de cards foi removida.
 - As duas capas de destaque carregam sem lazy; as três menores continuam lazy. Datas e durações foram conferidas no YouTube, mantendo os títulos e resumos anteriores aprovados.
 - Botões nativos com foco visível e teclado. Os efeitos usam transform e opacity com o easing do design system, respeitando pausa global e movimento reduzido. O exemplo do manual acompanha os cinco players independentes.
+- Capa e botão ficam ocultos durante a reprodução, inclusive enquanto o iframe está carregando; ao iniciar outra aula, os controles anteriores reaparecem.
 - A aula de sites mantém "Veja os sites que construí" para #sites. "Ver o canal" encerra a seção e abre o YouTube em nova aba.
 - Os resumos das aulas aguardam revisão do autor.
 

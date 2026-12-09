@@ -116,6 +116,7 @@ html.motion-paused *,html.motion-paused *::before,html.motion-paused *::after{an
     .lesson-video__frame{position:relative;aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--void-soft)}
     .lesson-video--featured .lesson-video__frame{border-color:color-mix(in srgb,var(--electric) 45%,transparent)}
     .lesson-video__cover,.lesson-video__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .lesson-video__frame [hidden]{display:none!important}
     .lesson-video__cover{object-fit:cover;transition:transform .7s var(--ease)}
     .lesson-play{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:14px;width:100%;padding:0;border:0;border-radius:inherit;background:linear-gradient(0deg,#050506b3,#0505061a 60%,transparent);color:var(--ink)}
     .lesson-play__icon{display:grid;place-items:center;width:76px;height:76px;border:1px solid #b0acff77;border-radius:50%;background:linear-gradient(180deg,#918bff,#8179ff 60%,var(--electric));color:var(--void);box-shadow:inset 0 1px 0 #fff6,0 8px 28px #6c63ff40;transition:transform .4s var(--ease)}
