@@ -1,6 +1,6 @@
 # HANDOFF
 
-Atualizado em 04/12/2026 (America/Sao_Paulo).
+Atualizado em 09/12/2026 (America/Sao_Paulo).
 
 ## Publicação
 
@@ -29,12 +29,13 @@ Atualizado em 04/12/2026 (America/Sao_Paulo).
 ## Aulas
 
 - Seção #aulas (02), logo após a faixa de experts e antes de Experiência em números. O menu tem "Aulas" logo após "Visão geral".
-- Player 16:9 com capa e botão de play. O iframe do YouTube (youtube-nocookie.com) só é criado depois do clique, já com autoplay.
-- Quatro cards selecionáveis trocam o vídeo sem recarregar a página, na ordem fixa: LiWZwOIjvtI, OFvRgrIOJxo, GJlZF48zVc0 e lqlG2EpRzDk. O primeiro abre selecionado. O card ativo usa o token --electric.
-- No desktop, o player ocupa cerca de dois terços da grade e a lista compacta fica à direita. No celular, o player vem antes da lista. Título e resumo ativos aparecem abaixo do player; somente o card selecionado mostra resumo na lista.
-- A aula de sites mostra o link "Veja os sites que construí" para #sites. A capa principal carrega sem lazy; as miniaturas continuam lazy. O iframe permanece ausente até reproduzir.
-- Datas e durações das duas aulas novas foram conferidas no YouTube. Pausa global e movimento reduzido suspendem os efeitos; o exemplo compacto foi incluído no design system.
-- Botão "Ver o canal" para o canal do YouTube, em nova aba.
+- Dois destaques iguais: lançamento clássico (aCFcQ3DFVns) e lançamento pago (LiWZwOIjvtI), cada um com player 16:9, etiqueta, metadados, título e resumo próprios. Electric aparece nas etiquetas e nas bordas.
+- "Mais aulas" apresenta OFvRgrIOJxo, GJlZF48zVc0 e lqlG2EpRzDk nessa ordem, com título e resumo uma única vez por vídeo.
+- Em 1440 e 1024 px, os destaques têm duas colunas e as demais aulas têm três. Em 760 px, os destaques empilham e as demais têm duas colunas. Em 390 px, tudo empilha e as aulas menores usam miniatura de 120 px; ao reproduzir, o player se expande para 16:9 no próprio local.
+- Cada aula toca no seu lugar. O iframe youtube-nocookie só é criado depois do clique, com autoplay; iniciar outra aula remove o iframe anterior e restaura sua capa. A seleção antiga de cards foi removida.
+- As duas capas de destaque carregam sem lazy; as três menores continuam lazy. Datas e durações foram conferidas no YouTube, mantendo os títulos e resumos anteriores aprovados.
+- Botões nativos com foco visível e teclado. Os efeitos usam transform e opacity com o easing do design system, respeitando pausa global e movimento reduzido. O exemplo do manual acompanha os cinco players independentes.
+- A aula de sites mantém "Veja os sites que construí" para #sites. "Ver o canal" encerra a seção e abre o YouTube em nova aba.
 - Os resumos das aulas aguardam revisão do autor.
 
 ## Estrutura

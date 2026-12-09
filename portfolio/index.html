@@ -1103,44 +1103,13 @@
     .browser-frame.is-playing .browser-frame__screen video{opacity:1}
     :is(html.motion-paused,html.motion-reduced) .browser-frame__screen video{opacity:0!important}
 
-    .lessons-layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;align-items:start}
-    .lesson-player{min-width:0}
-    .lesson-player__frame{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--void-soft);box-shadow:inset 0 1px 0 #ffffff0d,0 20px 60px #0003}
-    .lesson-player__cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
-    .lesson-player__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-    .lesson-play{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:16px;width:100%;padding:0;border:0;border-radius:inherit;background:linear-gradient(0deg,#050506cc,#05050633 55%,transparent);color:var(--ink)}
-    .lesson-play__icon{display:grid;place-items:center;width:88px;height:88px;border:1px solid #b0acff77;border-radius:50%;background:linear-gradient(180deg,#918bff,#8179ff 60%,#6c63ff);color:var(--void);box-shadow:inset 0 1px 0 #fff6,0 8px 28px #6c63ff40;transition:transform .4s var(--ease),box-shadow .4s}
-    .lesson-play__icon .icon{width:30px;height:30px;fill:currentColor;stroke:none;margin-left:4px}
-    .lesson-play:hover .lesson-play__icon{transform:scale(1.06);box-shadow:inset 0 1px 0 #fff8,0 0 40px #6c63ff55}
-    .lesson-play:hover~.lesson-player__cover,.lesson-player__frame:hover .lesson-player__cover{transform:scale(1.03)}
-    .lesson-play:focus-visible{outline:2px solid var(--signal);outline-offset:-6px}
-    .lesson-player__meta{display:grid;gap:8px;padding-top:18px}
-    .lesson-player__meta .caps{color:var(--signal)}
-    .lesson-player__title{font:500 clamp(20px,2vw,26px)/1.3 var(--font-ui);letter-spacing:-.035em}
-    .lesson-side{display:grid;gap:20px;justify-items:start;min-width:0}
-    .lesson-list{display:grid;gap:12px;width:100%;margin:0;padding:0;list-style:none}
-    .lesson-card{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:start;width:100%;padding:14px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.02);color:var(--ink);text-align:left;transition:border-color .4s var(--ease),background .4s var(--ease),box-shadow .4s var(--ease)}
-    .lesson-card:hover{border-color:color-mix(in srgb,var(--signal) 40%,transparent)}
-    .lesson-card[aria-pressed="true"]{border-color:var(--electric);background:color-mix(in srgb,var(--electric) 10%,transparent);box-shadow:inset 0 0 0 1px var(--electric),0 0 32px #6c63ff1a}
-    .lesson-play>.caps{padding:6px 14px;border:1px solid var(--line);border-radius:100px;background:#050506b3;color:var(--ink)}
-    @supports(backdrop-filter:blur(8px)){.lesson-play>.caps{background:#05050680;backdrop-filter:blur(8px)}}
-    .lesson-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
-    .lesson-card__body{display:grid;gap:6px;min-width:0}
-    .lesson-card__body .caps{font-size:9px;color:var(--muted)}
-    .lesson-card[aria-pressed="true"] .lesson-card__body .caps{color:var(--signal)}
-    .lesson-card strong{font:600 14px/1.4 var(--font-ui);letter-spacing:-.01em}
-    .lesson-card__summary{font:400 13px/1.6 var(--font-ui);color:var(--muted)}
-
-    @media(max-width:1199px){.lessons-layout{grid-template-columns:1fr}.lesson-list{grid-template-columns:repeat(2,minmax(0,1fr))}.lesson-card{grid-template-columns:1fr}}
     @media(max-width:1100px){:is(.sites,.lessons) .ds-head{gap:40px}}
     @media(max-width:800px){
       :is(.sites,.lessons) .ds-head{grid-template-columns:1fr;gap:24px;margin-bottom:32px}
       .site-card,.site-card--featured{grid-template-columns:1fr;gap:24px}
       .site-card:nth-child(even) .browser-frame{order:0}
       .site-card__body{padding:0 4px 4px}
-      .lesson-play__icon{width:72px;height:72px}
     }
-    @media(max-width:600px){.lesson-list{grid-template-columns:1fr}.lesson-card{grid-template-columns:112px minmax(0,1fr);gap:14px;padding:12px}}
     @media(max-width:430px){
       :is(.sites,.lessons) .ds-top{font-size:9px;gap:16px}
       :is(.sites,.lessons) .ds-top span:last-child{max-width:20ch}
@@ -1149,48 +1118,71 @@
       .site-card h3,.site-card--featured h3{font-size:32px}
       .browser-frame{border-radius:12px}
       .browser-frame__bar{height:32px;padding:0 12px;gap:10px}.browser-frame__dots i{width:6px;height:6px}.browser-frame__url{font-size:9px;padding:3px 10px}.browser-frame__bar::after{width:24px}
-      .lesson-card{grid-template-columns:96px minmax(0,1fr)}
-      .lesson-card__summary{font-size:12px}
-      .lesson-play__icon{width:60px;height:60px}.lesson-play__icon .icon{width:22px;height:22px}
-      .lesson-play .caps{display:none}
-      .lesson-side .button{width:100%}
     }
-    @media(prefers-reduced-motion:reduce){.browser-frame__screen video{display:none}:is(.sites-title,.lessons-title) .line-mask>span{animation:none!important;opacity:1!important;transform:none!important}.lesson-player__cover{transition:none}}
+    @media(prefers-reduced-motion:reduce){.browser-frame__screen video{display:none}:is(.sites-title,.lessons-title) .line-mask>span{animation:none!important;opacity:1!important;transform:none!important}}
 
-    /* Aulas na segunda dobra: player em destaque e seleção compacta. */
+    /* Aulas: dois destaques e três players independentes. */
     .lessons.ds-group{padding-block:28px 36px}
     .lessons.ds-group::before{animation:none}
     .lessons .ds-top{padding-bottom:14px;margin-bottom:20px}
-    .lessons .ds-head{grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:24px;margin-bottom:24px}
+    .lessons .ds-head{grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:24px;margin-bottom:28px}
     .lessons .ds-head h2{font-size:clamp(30px,3vw,44px);line-height:1.08;letter-spacing:-.055em}
     .lessons .ds-head em{font-style:italic}
-    .lessons-layout{grid-template-columns:minmax(0,1.85fr) minmax(0,1fr)}
-    .lesson-player__meta{gap:8px;padding-top:16px}
-    .lesson-player__meta .caps{font-size:10px}
-    .lesson-player__title{font-size:clamp(19px,1.7vw,25px)}
-    .lesson-player__summary{max-width:68ch;font:400 14px/1.65 var(--font-ui);color:var(--muted)}
-    .lesson-list{grid-template-columns:1fr;gap:10px}
-    .lesson-card{grid-template-columns:104px minmax(0,1fr);gap:12px;padding:12px;border-radius:14px;transition:transform .4s var(--ease)}
-    .lesson-card:hover{transform:translateY(-2px)}
-    .lesson-card strong{font-size:13px;line-height:1.45}
-    .lesson-card__body{gap:5px}
-    .lesson-card__summary{display:none;font-size:12px;line-height:1.6}
-    .lesson-card[aria-pressed="true"] .lesson-card__summary{display:block}
-    .lesson-card img{border-radius:7px}
-    .lesson-side{gap:16px}
-    .lesson-sites{justify-self:start;color:var(--signal);font:500 13px/1.6 var(--font-ui);text-underline-offset:4px}
-    .lesson-play__icon{transition:transform .4s var(--ease)}
-    :is(html.motion-paused,html.motion-reduced) .lessons :is(.lesson-card,.lesson-play__icon,.lesson-player__cover){transition:none;transform:none}
-    @media(max-width:1100px){.lesson-card{grid-template-columns:88px minmax(0,1fr);gap:10px;padding:10px}.lessons .ds-head{gap:24px}}
+    .lesson-highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+    .lesson-video{min-width:0}
+    .lesson-video__tag{display:flex;align-items:center;gap:10px;margin-bottom:14px;color:var(--signal);font-size:10px}
+    .lesson-video__tag::before{content:'';width:18px;height:2px;background:var(--electric)}
+    .lesson-video__frame{position:relative;aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--void-soft)}
+    .lesson-video--featured .lesson-video__frame{border-color:color-mix(in srgb,var(--electric) 45%,transparent)}
+    .lesson-video__cover,.lesson-video__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .lesson-video__cover{object-fit:cover;transition:transform .7s var(--ease)}
+    .lesson-play{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:14px;width:100%;padding:0;border:0;border-radius:inherit;background:linear-gradient(0deg,#050506b3,#0505061a 60%,transparent);color:var(--ink)}
+    .lesson-play__icon{display:grid;place-items:center;width:76px;height:76px;border:1px solid #b0acff77;border-radius:50%;background:linear-gradient(180deg,#918bff,#8179ff 60%,var(--electric));color:var(--void);box-shadow:inset 0 1px 0 #fff6,0 8px 28px #6c63ff40;transition:transform .4s var(--ease)}
+    .lesson-play__icon .icon{width:28px;height:28px;fill:currentColor;stroke:none;margin-left:3px}
+    .lesson-play__label{padding:5px 12px;border:1px solid var(--line);border-radius:100px;background:#050506b3;font-size:9px}
+    .lesson-play:focus-visible{outline:2px solid var(--signal);outline-offset:-6px}
+    .lesson-video__info{display:grid;gap:10px;padding-top:16px}
+    .lesson-video__heading{display:grid;gap:10px;min-width:0}
+    .lesson-video__meta{color:var(--muted);font-size:9px}
+    .lesson-video__heading :is(h3,h4){margin:0;font:500 clamp(22px,2vw,28px)/1.25 var(--font-ui);letter-spacing:-.035em}
+    .lesson-video__summary{max-width:64ch;color:var(--muted);font:400 14px/1.7 var(--font-ui)}
+    .lesson-library{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+    .lesson-library__title{margin-bottom:20px;color:var(--signal)}
+    .lesson-library__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+    .lesson-video--small .lesson-play__icon{width:56px;height:56px}
+    .lesson-video--small .lesson-play__icon .icon{width:22px;height:22px}
+    .lesson-video--small .lesson-play__label{display:none}
+    .lesson-video--small .lesson-video__heading h4{font-size:16px;line-height:1.45;letter-spacing:-.02em}
+    .lesson-video--small .lesson-video__summary{font-size:13px}
+    .lesson-sites{justify-self:start;display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--signal);font:500 13px/1.6 var(--font-ui);text-decoration:underline;text-underline-offset:4px}
+    .lesson-footer{display:flex;justify-content:center;margin-top:28px}
+    @media(hover:hover) and (pointer:fine){.lesson-play:hover .lesson-play__icon{transform:scale(1.06)}.lesson-video__frame:has(.lesson-play:hover) .lesson-video__cover{transform:scale(1.025)}}
+    @media(max-width:1100px){.lessons .ds-head{gap:24px}.lesson-highlights{gap:24px}.lesson-video__heading :is(h3,h4){font-size:22px}}
     @media(max-width:800px){
-      .lessons .ds-head,.lessons-layout{grid-template-columns:1fr;gap:20px}
+      .lessons .ds-head{grid-template-columns:1fr;gap:20px}
       .lessons .ds-head h2{font-size:clamp(30px,5vw,40px)}
       .lessons .ds-head p{max-width:52ch}
-      .lesson-card{grid-template-columns:120px minmax(0,1fr);padding:12px;gap:14px;min-height:80px}
-      .lesson-side{justify-items:stretch}.lesson-channel{justify-self:start}
+      .lesson-highlights{grid-template-columns:1fr;gap:28px}
+      .lesson-library__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+      .lesson-play__icon{width:64px;height:64px}
     }
-    @media(max-width:430px){.lessons .ds-head h2{font-size:30px}.lesson-card{grid-template-columns:112px minmax(0,1fr);gap:12px}.lesson-card strong{font-size:12px}.lesson-card__body .caps{font-size:9px}.lesson-player__summary{font-size:13px}}
-    @media(prefers-reduced-motion:reduce){.lessons :is(.lesson-card,.lesson-play__icon,.lesson-player__cover){transition:none;transform:none!important}}
+    @media(max-width:600px){
+      .lessons .ds-head h2{font-size:30px}
+      .lesson-library__grid{grid-template-columns:1fr;gap:0}
+      .lesson-video--small{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;padding-block:18px;border-top:1px solid var(--line)}
+      .lesson-video--small:first-child{padding-top:0;border-top:0}
+      .lesson-video--small .lesson-video__frame{grid-column:1;grid-row:1;border-radius:10px}
+      .lesson-video--small .lesson-video__info{display:contents}
+      .lesson-video--small .lesson-video__heading{grid-column:2;grid-row:1;gap:6px}
+      .lesson-video--small .lesson-video__heading h4{font-size:13px;line-height:1.5}
+      .lesson-video--small .lesson-video__meta{font-size:8px;letter-spacing:.08em}
+      .lesson-video--small .lesson-video__summary,.lesson-video--small .lesson-sites{grid-column:1/-1}
+      .lesson-video--small .lesson-play__icon{width:44px;height:44px}
+      .lesson-video--small.is-playing .lesson-video__frame{grid-column:1/-1}
+      .lesson-video--small.is-playing .lesson-video__heading{grid-column:1/-1;grid-row:auto}
+    }
+    :is(html.motion-paused,html.motion-reduced) .lessons :is(.lesson-play__icon,.lesson-video__cover){transition:none;transform:none!important}
+    @media(prefers-reduced-motion:reduce){.lessons :is(.lesson-play__icon,.lesson-video__cover){transition:none;transform:none!important}}
 
     /* Artigo editorial: superfície Paper e ação discreta. */
     .article-card{display:grid;grid-template-columns:160px minmax(0,1fr);grid-template-areas:"image head" "image text" "image credit" "image link";gap:12px 28px;align-items:start;margin-top:32px;padding:24px;border:1px solid var(--line-dark);border-radius:var(--radius);background:var(--paper);color:var(--void);box-shadow:inset 0 1px 0 #ffffff66}
@@ -1277,42 +1269,71 @@
         <div class="ds-top caps" data-rise><span>02 / AULAS</span><span>NO YOUTUBE, SEM EDIÇÃO</span></div>
         <header class="ds-head">
           <h2 class="lessons-title" id="lessons-title" data-lines-reveal><span class="line-mask" style="--delay:90ms"><span>Antes de conversar, veja como eu penso.</span></span> <span class="line-mask" style="--delay:200ms"><span><em>Aulas completas, gravadas sem edição.</em></span></span></h2>
-          <p data-rise style="--delay:240ms">Lançamento pago, operação e sites com IA, explicados do jeito que eu faço no dia a dia.</p>
+          <p data-rise style="--delay:240ms">Lançamento clássico e pago, operação e sites com IA, explicados do jeito que eu faço no dia a dia.</p>
         </header>
-        <div class="lessons-layout">
-          <div class="lesson-player" data-rise>
-            <!-- O iframe do YouTube só é criado depois do clique em reproduzir. -->
-            <div class="lesson-player__frame" data-lesson-frame>
-              <img class="lesson-player__cover" data-lesson-cover src="https://i.ytimg.com/vi/LiWZwOIjvtI/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/LiWZwOIjvtI/hqdefault.jpg" alt="" width="1280" height="720" decoding="async">
-              <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Tudo que um gestor de projetos pode te ensinar sobre lançamento pago"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="caps">Assistir à aula</span></button>
+        <div class="lesson-highlights" aria-label="Aulas em destaque">
+          <article class="lesson-video lesson-video--featured" data-lesson-video data-video-id="aCFcQ3DFVns" aria-labelledby="lesson-aCFcQ3DFVns-title" data-rise style="--delay:0ms">
+            <p class="lesson-video__tag caps">LANÇAMENTO CLÁSSICO</p>
+            <div class="lesson-video__frame" data-lesson-frame>
+              <img class="lesson-video__cover" data-lesson-cover src="https://i.ytimg.com/vi/aCFcQ3DFVns/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/aCFcQ3DFVns/hqdefault.jpg" alt="" width="1280" height="720" decoding="async">
+              <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula 2h30 para te explicar tudo que sei sobre lançamento clássico"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="lesson-play__label caps">Assistir à aula</span></button>
             </div>
-            <div class="lesson-player__meta"><p class="caps" data-lesson-meta>03/12/2026 · 97 min</p><h3 class="lesson-player__title" data-lesson-title aria-live="polite">Tudo que um gestor de projetos pode te ensinar sobre lançamento pago</h3><p class="lesson-player__summary" data-lesson-summary>O lançamento pago pelo olhar de quem organiza a operação, do planejamento ao carrinho.</p><a class="lesson-sites" data-lesson-sites href="#sites" hidden>Veja os sites que construí <span aria-hidden="true">↗</span></a></div>
-          </div>
-          <div class="lesson-side" data-rise style="--delay:120ms">
-            <ul class="lesson-list" aria-label="Escolha a aula">
-              <li><button class="lesson-card" type="button" aria-pressed="true" data-lesson="LiWZwOIjvtI" data-meta="03/12/2026 · 97 min" data-title="Tudo que um gestor de projetos pode te ensinar sobre lançamento pago" data-summary="O lançamento pago pelo olhar de quem organiza a operação, do planejamento ao carrinho.">
-                <img src="https://i.ytimg.com/vi/LiWZwOIjvtI/mqdefault.jpg" data-fallback="https://i.ytimg.com/vi/LiWZwOIjvtI/hqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">
-                <span class="lesson-card__body"><span class="caps">03/12/2026 · 97 min</span><strong>Tudo que um gestor de projetos pode te ensinar sobre lançamento pago</strong><span class="lesson-card__summary">O lançamento pago pelo olhar de quem organiza a operação, do planejamento ao carrinho.</span></span>
-              </button></li>
-              <li><button class="lesson-card" type="button" aria-pressed="false" data-lesson="OFvRgrIOJxo" data-meta="06/11/2026 · 39 min" data-title="Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho" data-summary="As diferenças entre os dois modelos de lançamento, etapa por etapa, da venda do ingresso à abertura do carrinho.">
-                <img src="https://i.ytimg.com/vi/OFvRgrIOJxo/mqdefault.jpg" data-fallback="https://i.ytimg.com/vi/OFvRgrIOJxo/hqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">
-                <span class="lesson-card__body"><span class="caps">06/11/2026 · 39 min</span><strong>Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho</strong><span class="lesson-card__summary">As diferenças entre os dois modelos de lançamento, etapa por etapa, da venda do ingresso à abertura do carrinho.</span></span>
-              </button></li>
-              <li><button class="lesson-card" type="button" aria-pressed="false" data-lesson="GJlZF48zVc0" data-meta="25/11/2026 · 81 min" data-title="Site com IA do zero ao ar: Claude Code, Codex, VS Code e Vercel" data-summary="Como eu construo e publico um site com IA, do primeiro arquivo ao domínio no ar." data-sites="true">
-                <img src="https://i.ytimg.com/vi/GJlZF48zVc0/mqdefault.jpg" data-fallback="https://i.ytimg.com/vi/GJlZF48zVc0/hqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">
-                <span class="lesson-card__body"><span class="caps">25/11/2026 · 81 min</span><strong>Site com IA do zero ao ar: Claude Code, Codex, VS Code e Vercel</strong><span class="lesson-card__summary">Como eu construo e publico um site com IA, do primeiro arquivo ao domínio no ar.</span></span>
-              </button></li>
-              <li><button class="lesson-card" type="button" aria-pressed="false" data-lesson="lqlG2EpRzDk" data-meta="14/10/2026 · 31 min" data-title="Como escrevo as copies de alta conversão de e-mail e cold call para prospecção B2B" data-summary="Aula gravada para a RP Trader: como estruturo e-mails frios e roteiros de ligação para prospecção B2B.">
-                <img src="https://i.ytimg.com/vi/lqlG2EpRzDk/mqdefault.jpg" data-fallback="https://i.ytimg.com/vi/lqlG2EpRzDk/hqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">
-                <span class="lesson-card__body"><span class="caps">14/10/2026 · 31 min</span><strong>Como escrevo as copies de alta conversão de e-mail e cold call para prospecção B2B</strong><span class="lesson-card__summary">Aula gravada para a RP Trader: como estruturo e-mails frios e roteiros de ligação para prospecção B2B.</span></span>
-              </button></li>
-            </ul>
-            <a class="button lesson-channel" href="https://www.youtube.com/@alissonsegecs5304" target="_blank" rel="noopener" aria-label="Ver o canal no YouTube, abre em nova aba">Ver o canal <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            <div class="lesson-video__info">
+              <div class="lesson-video__heading"><p class="lesson-video__meta caps">09/12/2026 · 155 min</p><h3 id="lesson-aCFcQ3DFVns-title">2h30 para te explicar tudo que sei sobre lançamento clássico</h3></div>
+              <p class="lesson-video__summary">Uma aula de 2h30 com tudo o que eu sei sobre lançamento clássico.</p>
+            </div>
+          </article>
+          <article class="lesson-video lesson-video--featured" data-lesson-video data-video-id="LiWZwOIjvtI" aria-labelledby="lesson-LiWZwOIjvtI-title" data-rise style="--delay:90ms">
+            <p class="lesson-video__tag caps">LANÇAMENTO PAGO</p>
+            <div class="lesson-video__frame" data-lesson-frame>
+              <img class="lesson-video__cover" data-lesson-cover src="https://i.ytimg.com/vi/LiWZwOIjvtI/maxresdefault.jpg" data-fallback="https://i.ytimg.com/vi/LiWZwOIjvtI/hqdefault.jpg" alt="" width="1280" height="720" decoding="async">
+              <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Tudo que um gestor de projetos pode te ensinar sobre lançamento pago"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="lesson-play__label caps">Assistir à aula</span></button>
+            </div>
+            <div class="lesson-video__info">
+              <div class="lesson-video__heading"><p class="lesson-video__meta caps">03/12/2026 · 97 min</p><h3 id="lesson-LiWZwOIjvtI-title">Tudo que um gestor de projetos pode te ensinar sobre lançamento pago</h3></div>
+              <p class="lesson-video__summary">O lançamento pago pelo olhar de quem organiza a operação, do planejamento ao carrinho.</p>
+            </div>
+          </article>
+        </div>
+        <div class="lesson-library">
+          <h3 class="lesson-library__title caps" data-rise>Mais aulas</h3>
+          <div class="lesson-library__grid">
+          <article class="lesson-video lesson-video--small" data-lesson-video data-video-id="OFvRgrIOJxo" aria-labelledby="lesson-OFvRgrIOJxo-title" data-rise style="--delay:0ms">
+            <div class="lesson-video__frame" data-lesson-frame>
+              <img class="lesson-video__cover" data-lesson-cover src="https://i.ytimg.com/vi/OFvRgrIOJxo/hqdefault.jpg" data-fallback="https://i.ytimg.com/vi/OFvRgrIOJxo/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="lesson-play__label caps">Assistir à aula</span></button>
+            </div>
+            <div class="lesson-video__info">
+              <div class="lesson-video__heading"><p class="lesson-video__meta caps">06/11/2026 · 39 min</p><h4 id="lesson-OFvRgrIOJxo-title">Lançamento Pago x Clássico: Aula Completa, do Ingresso ao Carrinho</h4></div>
+              <p class="lesson-video__summary">As diferenças entre os dois modelos de lançamento, etapa por etapa, da venda do ingresso à abertura do carrinho.</p>
+            </div>
+          </article>
+          <article class="lesson-video lesson-video--small" data-lesson-video data-video-id="GJlZF48zVc0" aria-labelledby="lesson-GJlZF48zVc0-title" data-rise style="--delay:90ms">
+            <div class="lesson-video__frame" data-lesson-frame>
+              <img class="lesson-video__cover" data-lesson-cover src="https://i.ytimg.com/vi/GJlZF48zVc0/hqdefault.jpg" data-fallback="https://i.ytimg.com/vi/GJlZF48zVc0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Site com IA do zero ao ar: Claude Code, Codex, VS Code e Vercel"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="lesson-play__label caps">Assistir à aula</span></button>
+            </div>
+            <div class="lesson-video__info">
+              <div class="lesson-video__heading"><p class="lesson-video__meta caps">25/11/2026 · 81 min</p><h4 id="lesson-GJlZF48zVc0-title">Site com IA do zero ao ar: Claude Code, Codex, VS Code e Vercel</h4></div>
+              <p class="lesson-video__summary">Como eu construo e publico um site com IA, do primeiro arquivo ao domínio no ar.</p>
+              <a class="lesson-sites" href="#sites">Veja os sites que construí <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="lesson-video lesson-video--small" data-lesson-video data-video-id="lqlG2EpRzDk" aria-labelledby="lesson-lqlG2EpRzDk-title" data-rise style="--delay:180ms">
+            <div class="lesson-video__frame" data-lesson-frame>
+              <img class="lesson-video__cover" data-lesson-cover src="https://i.ytimg.com/vi/lqlG2EpRzDk/hqdefault.jpg" data-fallback="https://i.ytimg.com/vi/lqlG2EpRzDk/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Como escrevo as copies de alta conversão de e-mail e cold call para prospecção B2B"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="lesson-play__label caps">Assistir à aula</span></button>
+            </div>
+            <div class="lesson-video__info">
+              <div class="lesson-video__heading"><p class="lesson-video__meta caps">14/10/2026 · 31 min</p><h4 id="lesson-lqlG2EpRzDk-title">Como escrevo as copies de alta conversão de e-mail e cold call para prospecção B2B</h4></div>
+              <p class="lesson-video__summary">Aula gravada para a RP Trader: como estruturo e-mails frios e roteiros de ligação para prospecção B2B.</p>
+            </div>
+          </article>
           </div>
         </div>
+        <div class="lesson-footer" data-rise><a class="button lesson-channel" href="https://www.youtube.com/@alissonsegecs5304" target="_blank" rel="noopener" aria-label="Ver o canal no YouTube, abre em nova aba">Ver o canal <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
       </div>
     </section>
-
     <section class="results" id="resultados" aria-labelledby="results-title" tabindex="-1">
       <div class="wrap">
         <div class="section-top caps" data-rise><span>03 / Experiência em números</span><span>Copy · Gestão · Estratégia</span></div>
@@ -2317,45 +2338,35 @@
         });
         syncSitesMotion = () => players.forEach(sync => sync());
       })();
-      // Aulas: capa e botão primeiro; o iframe do youtube-nocookie entra somente após o clique.
+      // Cada aula tem seu player; apenas um iframe permanece ativo.
       (() => {
         const section = $('#aulas'); if (!section) return;
-        const frame = section.querySelector('[data-lesson-frame]'), cover = section.querySelector('[data-lesson-cover]');
-        const playButton = section.querySelector('[data-lesson-play]');
-        const title = section.querySelector('[data-lesson-title]'), meta = section.querySelector('[data-lesson-meta]');
-        const summary = section.querySelector('[data-lesson-summary]'), sitesLink = section.querySelector('[data-lesson-sites]');
-        const cards = Array.from(section.querySelectorAll('[data-lesson]'));
-        let current = cards.find(card => card.getAttribute('aria-pressed') === 'true') || cards[0];
-        section.querySelectorAll('img[data-fallback]').forEach(img => {
-          const useFallback = () => { if (img.src !== img.dataset.fallback) img.src = img.dataset.fallback; };
-          img.addEventListener('error', useFallback);
-          // A capa ausente do YouTube pode chegar como imagem de 120 px.
-          img.addEventListener('load', () => { if (img.naturalWidth && img.naturalWidth < 200) useFallback(); });
-          if (img.complete && img.naturalWidth === 0 && img.currentSrc) useFallback();
-        });
-        const embed = id => {
-          const iframe = document.createElement('iframe');
-          iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
-          iframe.title = 'Aula no YouTube: ' + current.dataset.title;
-          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-          iframe.allowFullscreen = true; iframe.referrerPolicy = 'strict-origin-when-cross-origin';
-          frame.querySelector('iframe')?.remove();
-          frame.appendChild(iframe); cover.hidden = true; playButton.hidden = true;
-          iframe.focus();
+        const videos = Array.from(section.querySelectorAll('[data-lesson-video]'));
+        let active = null;
+        const stop = video => {
+          video.querySelector('iframe')?.remove();
+          video.querySelector('[data-lesson-cover]').hidden = false;
+          video.querySelector('[data-lesson-play]').hidden = false;
+          video.classList.remove('is-playing');
         };
-        playButton.addEventListener('click', () => embed(current.dataset.lesson));
-        cards.forEach(card => card.addEventListener('click', () => {
-          if (card === current) return;
-          current = card;
-          cards.forEach(item => item.setAttribute('aria-pressed', String(item === card)));
-          const id = card.dataset.lesson;
-          title.textContent = card.dataset.title; meta.textContent = card.dataset.meta;
-          summary.textContent = card.dataset.summary; sitesLink.hidden = card.dataset.sites !== 'true';
-          playButton.setAttribute('aria-label', 'Reproduzir a aula ' + card.dataset.title);
-          if (frame.querySelector('iframe')) { embed(id); return; }
-          cover.dataset.fallback = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
-          cover.src = 'https://i.ytimg.com/vi/' + id + '/maxresdefault.jpg';
-        }));
+        videos.forEach(video => {
+          const cover = video.querySelector('[data-lesson-cover]'), play = video.querySelector('[data-lesson-play]');
+          const useFallback = () => { if (cover.src !== cover.dataset.fallback) cover.src = cover.dataset.fallback; };
+          cover.addEventListener('error', useFallback);
+          cover.addEventListener('load', () => { if (cover.naturalWidth && cover.naturalWidth < 200) useFallback(); });
+          if (cover.complete && cover.naturalWidth === 0 && cover.currentSrc) useFallback();
+          play.addEventListener('click', () => {
+            if (active) stop(active);
+            const iframe = document.createElement('iframe');
+            iframe.src = 'https://www.youtube-nocookie.com/embed/' + video.dataset.videoId + '?autoplay=1&rel=0&playsinline=1';
+            iframe.title = 'Aula no YouTube: ' + video.querySelector('h3,h4').textContent;
+            iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+            iframe.allowFullscreen = true; iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+            video.querySelector('[data-lesson-frame]').appendChild(iframe);
+            cover.hidden = true; play.hidden = true; video.classList.add('is-playing');
+            active = video; iframe.focus({preventScroll:true});
+          });
+        });
       })();
       fine.addEventListener('change', syncMotionEffects);
       document.addEventListener('visibilitychange', syncMotionEffects);
