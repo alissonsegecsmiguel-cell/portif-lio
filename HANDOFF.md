@@ -1,9 +1,10 @@
 # HANDOFF
 
-Atualizado em 09/12/2026 (America/Sao_Paulo).
+Atualizado em 10/12/2026 (America/Sao_Paulo).
 
 ## Publicação
 
+- 09/12/2026: a correção e2ee2a1, que oculta capa e botão enquanto o iframe reproduz, foi publicada e conferida no domínio público.
 - 09/12/2026: publicados dois destaques de Aulas, três aulas complementares, o ajuste do nome no Sobre e o fluxo de trabalho direto na main. Conferidos no domínio público, com revisão dos controles durante a reprodução.
 - 04/12/2026: dev integrada na main a pedido do usuário, com Aulas na segunda dobra, quatro vídeos, card editorial no Sobre e reforço de proteção nas rotas do painel. Publicação conferida no domínio público.
 - 12/11/2026: dev integrada na main a pedido do usuário, com as seções Sites e Aulas.
@@ -34,6 +35,7 @@ Atualizado em 09/12/2026 (America/Sao_Paulo).
 - "Mais aulas" apresenta OFvRgrIOJxo, GJlZF48zVc0 e lqlG2EpRzDk nessa ordem, com título e resumo uma única vez por vídeo.
 - Em 1440 e 1024 px, os destaques têm duas colunas e as demais aulas têm três. Em 760 px, os destaques empilham e as demais têm duas colunas. Em 390 px, tudo empilha e as aulas menores usam miniatura de 120 px; ao reproduzir, o player se expande para 16:9 no próprio local.
 - Cada aula toca no seu lugar. O iframe youtube-nocookie só é criado depois do clique, com autoplay; iniciar outra aula remove o iframe anterior e restaura sua capa. A seleção antiga de cards foi removida.
+- O controle de reprodução é compartilhado com o ensaio do Sobre: apenas um vídeo do YouTube permanece ativo por vez na página.
 - As duas capas de destaque carregam sem lazy; as três menores continuam lazy. Datas e durações foram conferidas no YouTube, mantendo os títulos e resumos anteriores aprovados.
 - Botões nativos com foco visível e teclado. Os efeitos usam transform e opacity com o easing do design system, respeitando pausa global e movimento reduzido. O exemplo do manual acompanha os cinco players independentes.
 - Capa e botão ficam ocultos durante a reprodução, inclusive enquanto o iframe está carregando; ao iniciar outra aula, os controles anteriores reaparecem.
@@ -41,8 +43,6 @@ Atualizado em 09/12/2026 (America/Sao_Paulo).
 - Os resumos das aulas aguardam revisão do autor.
 
 ## Estrutura
-
-- portfolio/assets/artigo-blake-07352fa429c3.webp: gravura utilizada no card editorial do Sobre, com 41,5 KB.
 
 - portfolio/index.html: página principal do portfólio.
 - portfolio/assets/: imagens, vídeos, ícones e fontes utilizados pelo site.
@@ -55,8 +55,10 @@ Atualizado em 09/12/2026 (America/Sao_Paulo).
 
 ## Decisões de copy e design
 
-- O Sobre (08) inclui um card discreto após "Aprendi com", com o artigo "Por que Deus permite mal no mundo?", capa de William Blake e crédito preservado. O link abre o blog da Igreja Kemuel em nova aba.
-- O card editorial usa a superfície Paper, título Fraunces, imagem integral e link de texto. O componente está exemplificado no design system e foi revisado nas quatro larguras da fila.
+- O Sobre (08) inclui um card de ensaio após "Aprendi com", com o artigo "Por que Deus permite mal no mundo?" e o vídeo b29oyfgzoEE do canal Jovem Intelectual, fora da seção comercial de Aulas.
+- O card mantém superfície Paper, borda e título Fraunces. O player reutiliza lesson-video, com capa lazy e iframe somente no clique; data e duração ficam abaixo da mídia. No computador, o vídeo ocupa cerca de 45% da grade à esquerda; no celular, fica acima do texto.
+- "Ler o artigo" e "Ver o canal Jovem Intelectual" abrem em nova aba com aviso acessível. Os links ficam lado a lado no computador e empilhados até 800 px. A gravura e seu crédito foram retirados do card, e o arquivo sem uso foi removido.
+- O exemplo do ensaio no design system acompanha o novo formato e compartilha a reprodução com as aulas do manual.
 
 - Preservar a copy, a ordem dos cases e a hierarquia dos canais sociais aprovadas.
 - Manter os tokens, as fontes e as curvas de movimento do design system.
@@ -78,6 +80,7 @@ Atualizado em 09/12/2026 (America/Sao_Paulo).
 
 ## Validações desta entrega
 
+- O ensaio com artigo e vídeo foi validado localmente em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390, com reprodução coordenada com as aulas, teclado, pausa e movimento reduzido. O restante do Sobre foi preservado.
 - A publicação de 04/12/2026 foi conferida em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390. Aulas, card editorial, imagens e navegação foram revisados no domínio público.
 - Prévia local em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390: sem rolagem horizontal, sem erros no console e sem recursos quebrados.
 - Nenhum iframe do YouTube antes do clique; troca de aula por clique e por teclado.
