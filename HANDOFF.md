@@ -4,6 +4,7 @@ Atualizado em 10/12/2026 (America/Sao_Paulo).
 
 ## Publicação
 
+- 10/12/2026: o ensaio em artigo e vídeo no Sobre (628e783) foi publicado e conferido no domínio público, com reprodução coordenada com as aulas.
 - 09/12/2026: a correção e2ee2a1, que oculta capa e botão enquanto o iframe reproduz, foi publicada e conferida no domínio público.
 - 09/12/2026: publicados dois destaques de Aulas, três aulas complementares, o ajuste do nome no Sobre e o fluxo de trabalho direto na main. Conferidos no domínio público, com revisão dos controles durante a reprodução.
 - 04/12/2026: dev integrada na main a pedido do usuário, com Aulas na segunda dobra, quatro vídeos, card editorial no Sobre e reforço de proteção nas rotas do painel. Publicação conferida no domínio público.
@@ -41,6 +42,7 @@ Atualizado em 10/12/2026 (America/Sao_Paulo).
 - Capa e botão ficam ocultos durante a reprodução, inclusive enquanto o iframe está carregando; ao iniciar outra aula, os controles anteriores reaparecem.
 - A aula de sites mantém "Veja os sites que construí" para #sites. "Ver o canal" encerra a seção e abre o YouTube em nova aba.
 - Os resumos das aulas aguardam revisão do autor.
+- O título do destaque de lançamento pago foi sincronizado com o YouTube em 10/12/2026: "1h36 | tudo que precisa saber sobre lançamento pago [NÍVEL INTERMEDIÁRIO]". O nome acessível do botão e o exemplo no design system acompanham a alteração.
 
 ## Estrutura
 
