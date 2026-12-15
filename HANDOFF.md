@@ -4,6 +4,8 @@ Atualizado em 15/12/2026 (America/Sao_Paulo).
 
 ## Publicação
 
+- 15/12/2026: as ferramentas nos cards de Sites (4944a96) foram publicadas e conferidas no domínio público, com logos locais monocromáticos e quebra de linha no celular.
+
 - 14/12/2026: a nova chamada de Aulas (57bc6b8) foi publicada e conferida no domínio público, com o destaque sobre funis de marketing e o rótulo superior simplificado.
 - 14/12/2026: a correção da primeira dobra em telas baixas (d87836f) foi publicada e conferida no domínio público, com cursor e crase ajustados e composição preservada no celular e nas telas grandes.
 - 14/12/2026: a aula sobre a construção de um sistema financeiro (06fe494) foi publicada em Mais aulas e conferida no domínio público, com grade de quatro, duas e uma coluna conforme a largura.
@@ -26,13 +28,15 @@ Atualizado em 15/12/2026 (America/Sao_Paulo).
 ## Sites
 
 - Seção #sites (05), entre Cases e Habilidades, com o link "Sites" no menu, entre Resultados e Habilidades.
-- Quatro cards: Caderninho na Mão, Igreja Kemuel, Plataforma financeira privada e Este portfólio. O primeiro é o destaque.
+- Cinco cards: Caderninho na Mão, Igreja Kemuel, Plataforma financeira privada, Sistema financeiro da agência e Este portfólio. O primeiro é o destaque.
 - Cada card tem um vídeo curto dentro de uma moldura de navegador. No computador, o lado do vídeo alterna; no celular, o vídeo fica em cima.
 - Vídeos em portfolio/assets/sites/: MP4 (H.264) e WebM (VP9), com 8 a 12 segundos, sem áudio e com até 1,5 MB cada, além de um poster WebP do primeiro quadro.
 - Os vídeos carregam e tocam somente com o card visível e pausam fora da tela. Com a pausa global ou o movimento reduzido, fica só o poster.
 - O card da plataforma privada não tem link. No lugar do botão, mostra um selo de acesso restrito. O vídeo usa somente nomes genéricos e números fictícios, e a moldura mostra "painel privado".
+- O card do sistema financeiro usa exclusivamente o modo de demonstração, com seis quadros revisados antes do uso. Mostra a nota "Vídeo gravado com dados fictícios." e o selo "Uso interno · sem acesso público". Sua lista de ferramentas é Claude, Codex, Claude Code, React, Supabase, GitHub e Vercel.
+- O card #site-sistema-financeiro e a aula #aula-sistema-financeiro têm links recíprocos com foco visível, sem iniciar a aula automaticamente.
 - O vídeo do portfólio foi gravado da prévia local, antes da inclusão das seções novas.
-- Os quatro cards usam "Ferramentas utilizadas" no lugar das etiquetas em pílula. A lista mantém o nome de cada ferramenta e logos monocromáticos de 18 px no tom secundário, com quebra natural de linha.
+- Os cinco cards usam "Ferramentas utilizadas" no lugar das etiquetas em pílula. A lista mantém o nome de cada ferramenta e logos monocromáticos de 18 px no tom secundário, com quebra natural de linha.
 - Caderninho, Igreja Kemuel e Este portfólio mostram Claude, ChatGPT, Google Flow, Codex, Claude Code, GitHub e Vercel. A plataforma privada mostra Claude, Codex, Claude Code, Google Apps Script, GitHub e Vercel. As ordens seguem essa sequência; n8n não faz parte dessas listas.
 - Os símbolos do Simple Icons são compartilhados dentro de cada HTML, sem requisições externas ou adicionais. Codex e ChatGPT usam OpenAI; Claude Code usa Claude. Google Flow aparece somente pelo nome. Fontes e licença CC0-1.0 estão em portfolio/assets/site-tools-LICENSE.txt.
 
@@ -51,7 +55,7 @@ Atualizado em 15/12/2026 (America/Sao_Paulo).
 - A aula de sites mantém "Veja os sites que construí" para #sites. "Ver o canal" encerra a seção e abre o YouTube em nova aba.
 - Os resumos das aulas aguardam revisão do autor.
 - O título do destaque de lançamento pago foi sincronizado com o YouTube em 10/12/2026: "1h36 | tudo que precisa saber sobre lançamento pago [NÍVEL INTERMEDIÁRIO]". O nome acessível do botão e o exemplo no design system acompanham a alteração.
-- A aula "Criei um sistema financeiro com Claude Code e Codex do zero" entrou após a aula de sites, com data 14/12/2026 e duração arredondada de 133 min, conferidas no YouTube. Resumo: "A construção de um sistema financeiro do zero, com Claude Code e Codex." Sem link extra.
+- A aula "Criei um sistema financeiro com Claude Code e Codex do zero" entrou após a aula de sites, com data 14/12/2026 e duração arredondada de 133 min, conferidas no YouTube. Resumo: "A construção de um sistema financeiro do zero, com Claude Code e Codex." Agora inclui "Veja o sistema na seção Sites" para o novo card.
 
 ## Estrutura
 
@@ -95,6 +99,8 @@ Atualizado em 15/12/2026 (America/Sao_Paulo).
 
 ## Validações desta entrega
 
+- O novo card foi conferido nas quatro larguras e nas duas URLs, com cinco projetos, alternância da mídia e ferramentas locais. Os links recíprocos recebem foco visível por clique e teclado sem abrir o player. O vídeo respeita visibilidade, pausa global e movimento reduzido. O manual inclui a variante com nota de demonstração.
+
 - As listas de ferramentas passaram nas quatro larguras e nas duas URLs: ordem e nomes corretos, logos monocromáticos visíveis, nomes acessíveis e quebra de linha sem rolagem horizontal. O exemplo do design system passou nas quatro larguras; a prévia por arquivo renderiza todos os logos. Scripts de vídeo e animação foram preservados.
 - A primeira dobra foi conferida antes e depois nas 11 janelas da tarefa 08, nas duas URLs, sem sobreposição. Nas telas baixas de computador, a folga mínima medida foi 29 px abaixo do cabeçalho e 27 px antes da barra inferior. Comparação geométrica preservou celular e telas maiores. Cursor, pausa e movimento reduzido passaram nos testes de interação.
 - A tarefa 07 foi validada localmente nas quatro larguras e nas duas URLs, com quatro aulas menores na ordem solicitada, capas alinhadas, teclado e apenas um iframe ativo entre Aulas e Sobre. Prints e relatório ficam fora do Git.
@@ -114,7 +120,6 @@ Atualizado em 15/12/2026 (America/Sao_Paulo).
 
 ## Backlog
 
-- Adicionar o próximo card interno de Sites após disponibilização do material de demonstração com conteúdo fictício.
 - Revisar os resumos das aulas e o texto editorial nos próximos refinamentos de copy.
 
 ## Pendências que dependem de pessoas

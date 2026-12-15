@@ -1101,6 +1101,9 @@
 .site-tool{display:inline-flex;align-items:center;gap:8px;max-width:100%;color:var(--muted);font:400 13px/1.5 var(--font-ui);white-space:nowrap}
 .site-tool__icon{display:block;width:18px;height:18px;flex:none;fill:currentColor;stroke:none}
     .site-card .button{margin-top:8px}
+
+    .site-demo-note{color:var(--muted);font:400 12px/1.6 var(--font-ui)}
+    [data-linked-focus]:focus{outline:2px solid var(--signal);outline-offset:6px}
     .site-seal{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:8px;padding:0 20px;border:1px dashed var(--line);border-radius:100px;color:var(--muted);font:500 12px/1.4 var(--font-ui)}
     .site-seal .icon{width:16px;height:16px;color:var(--signal)}
     .browser-frame{position:relative;min-width:0;margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--void);box-shadow:inset 0 1px 0 #ffffff0d,0 20px 60px #0003}
@@ -1223,6 +1226,8 @@
 <symbol id="site-tool-googleappsscript" viewBox="0 0 24 24" fill="currentColor"><path d="M12.363 2.54a3.136 3.136 0 0 0-.376.022 2.864 2.864 0 0 0-1.589.828c-.562.58-.82 1.115-.773 1.943-.01.264.193 1.023.272 1.274 1.115 3.546 2.09 6.75 3.26 10.279.08.246.168.486.267.72.02.047.035.046.048-.004.077-.297.174-.612.29-.945.894-2.576 1.772-5.14 2.633-7.696a.345.345 0 0 0 .004-.217 163.054 163.054 0 0 0-1.49-4.572 2.603 2.603 0 0 0-.704-.933c-.55-.46-1.166-.694-1.842-.7Zm9.078.117a2.734 2.734 0 0 0-2.878 1.828l-4.576 13.289a2.734 2.734 0 0 0 1.695 3.475l.12.04a2.734 2.734 0 0 0 3.475-1.694L23.85 6.307a2.734 2.734 0 0 0-1.695-3.476c-.233-.1-.506-.124-.716-.174ZM12.375 3.96a1.396 1.396 0 1 1 0 2.791 1.395 1.395 0 0 1 0-2.79zm8.809.07a1.402 1.402 0 1 1 0 2.803 1.402 1.402 0 0 1 0-2.803zM5.419 7.605a2.853 2.853 0 0 0-.468.052 2.683 2.683 0 0 0-1.337.627 2.62 2.62 0 0 0-.924 1.833 3.808 3.808 0 0 0 0 .648 2.52 2.52 0 0 0 .673 1.52c.221.238.465.454.732.648 3.043 2.21 6.08 4.43 9.108 6.664a.78.78 0 0 0 .158.089c.03-.043.032-.098.007-.167a17.409 17.409 0 0 0-.317-1.066 532.752 532.752 0 0 1-2.02-6.251 41.91 41.91 0 0 0-.497-1.477c-.967-.849-2.078-1.6-3.023-2.302A3.848 3.848 0 0 0 6.153 7.7a2.388 2.388 0 0 0-.734-.094Zm.02 1.424a1.398 1.398 0 1 1 0 2.796 1.398 1.398 0 0 1 0-2.796zm-2.458 6.792c-.733-.006-1.375.202-1.927.622a2.72 2.72 0 0 0-.95 1.45 2.78 2.78 0 0 0-.09 1.04 2.74 2.74 0 0 0 .695 1.583c.664.578 1.26.85 2 .945 1.42-.005 2.84-.012 4.262-.02h.418c2.277-.003 4.513-.002 6.706.003.148.005.28.003.392-.01.06-.005.091-.031.092-.077a10.656 10.656 0 0 0-.834-.653 488.746 488.746 0 0 1-6.57-4.815.236.236 0 0 0-.14-.047c-1.34-.003-2.691-.01-4.054-.02zm-.19 1.418a1.402 1.402 0 1 1 0 2.803 1.402 1.402 0 0 1 0-2.803zm13.874.002a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8z"/></symbol>
 <symbol id="site-tool-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
 <symbol id="site-tool-vercel" viewBox="0 0 24 24" fill="currentColor"><path d="m12 1.608 12 20.784H0Z"/></symbol>
+<symbol id="site-tool-react" viewBox="0 0 24 24" fill="currentColor"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></symbol>
+<symbol id="site-tool-supabase" viewBox="0 0 24 24" fill="currentColor"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/></symbol>
   </defs></svg>
   <div class="cursor-ring" aria-hidden="true"></div>
   <a class="skip-link" href="#cases">Pular para cases</a>
@@ -1342,7 +1347,7 @@
               <a class="lesson-sites" href="#sites">Veja os sites que construí <span aria-hidden="true">↗</span></a>
             </div>
           </article>
-          <article class="lesson-video lesson-video--small" data-lesson-video data-video-id="XNEiH2IzSBM" aria-labelledby="lesson-XNEiH2IzSBM-title" data-rise style="--delay:180ms">
+          <article class="lesson-video lesson-video--small" id="aula-sistema-financeiro" tabindex="-1" data-linked-focus data-lesson-video data-video-id="XNEiH2IzSBM" aria-labelledby="lesson-XNEiH2IzSBM-title" data-rise style="--delay:180ms">
             <div class="lesson-video__frame" data-lesson-frame>
               <img class="lesson-video__cover" data-lesson-cover src="https://i.ytimg.com/vi/XNEiH2IzSBM/hqdefault.jpg" data-fallback="https://i.ytimg.com/vi/XNEiH2IzSBM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
               <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Criei um sistema financeiro com Claude Code e Codex do zero"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="lesson-play__label caps">Assistir à aula</span></button>
@@ -1350,6 +1355,7 @@
             <div class="lesson-video__info">
               <div class="lesson-video__heading"><p class="lesson-video__meta caps">14/12/2026 · 133 min</p><h4 id="lesson-XNEiH2IzSBM-title">Criei um sistema financeiro com Claude Code e Codex do zero</h4></div>
               <p class="lesson-video__summary">A construção de um sistema financeiro do zero, com Claude Code e Codex.</p>
+              <a class="lesson-sites" href="#site-sistema-financeiro">Veja o sistema na seção Sites <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article class="lesson-video lesson-video--small" data-lesson-video data-video-id="lqlG2EpRzDk" aria-labelledby="lesson-lqlG2EpRzDk-title" data-rise style="--delay:270ms">
@@ -1634,7 +1640,7 @@
         <div class="ds-top caps" data-rise><span>05 / SITES</span><span>DESIGN, CÓDIGO E TESTES</span></div>
         <header class="ds-head">
           <h2 class="sites-title" id="sites-title" data-lines-reveal><span class="line-mask" style="--delay:90ms"><span>Também construo as páginas.</span></span> <span class="line-mask" style="--delay:200ms"><span><em>Do design ao código.</em></span></span></h2>
-          <p data-rise style="--delay:240ms">Quatro projetos recentes, com design system próprio, testes automatizados e atenção total ao celular.</p>
+          <p data-rise style="--delay:240ms">Cinco projetos recentes, com design system próprio, testes automatizados e atenção total ao celular.</p>
         </header>
         <div class="site-list">
           <article class="site-card site-card--featured" data-rise aria-labelledby="site-caderninho-title">
@@ -1715,6 +1721,35 @@
                 </ul>
               </div>
               <p class="site-seal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Plataforma privada · acesso só para clientes</p>
+            </div>
+          </article>
+          <article class="site-card" id="site-sistema-financeiro" tabindex="-1" data-linked-focus data-rise aria-labelledby="site-sistema-financeiro-title">
+            <figure class="browser-frame" data-site-video>
+              <div class="browser-frame__bar" aria-hidden="true"><span class="browser-frame__dots"><i></i><i></i><i></i></span><span class="browser-frame__url">sistema interno</span></div>
+              <div class="browser-frame__screen">
+                <img src="assets/sites/sistema-financeiro.webp" alt="" width="1280" height="800" loading="lazy" decoding="async">
+                <video muted loop playsinline preload="none" poster="assets/sites/sistema-financeiro.webp" width="1280" height="800" aria-label="Demonstração do sistema financeiro com dados fictícios"><source data-src="assets/sites/sistema-financeiro.webm" type="video/webm"><source data-src="assets/sites/sistema-financeiro.mp4" type="video/mp4"></video>
+              </div>
+            </figure>
+            <div class="site-card__body">
+              <p class="caps site-card__type">Sistema interno · React, Supabase e Vercel</p>
+              <h3 id="site-sistema-financeiro-title">Sistema financeiro da agência</h3>
+              <p>O financeiro da minha agência: contas a pagar e a receber, calendário de pagamentos e documentos num lugar só. Um lançamento leva poucos segundos e o mês inteiro cabe em uma tela.</p>
+              <div class="site-tools">
+                <p class="site-tools__label caps" id="site-tools-sistema-label">Ferramentas utilizadas</p>
+                <ul class="site-tools__list" aria-labelledby="site-tools-sistema-label">
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-claude"/></svg><span>Claude</span></li>
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-openai"/></svg><span>Codex</span></li>
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-claude"/></svg><span>Claude Code</span></li>
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-react"/></svg><span>React</span></li>
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-supabase"/></svg><span>Supabase</span></li>
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-github"/></svg><span>GitHub</span></li>
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-vercel"/></svg><span>Vercel</span></li>
+                </ul>
+                <p class="site-demo-note">Vídeo gravado com dados fictícios.</p>
+              </div>
+              <p class="site-seal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Uso interno · sem acesso público</p>
+              <a class="button" href="#aula-sistema-financeiro">Ver a aula de como foi feito <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
             </div>
           </article>
           <article class="site-card" data-rise aria-labelledby="site-portfolio-title">
