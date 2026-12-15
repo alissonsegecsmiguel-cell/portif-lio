@@ -1,9 +1,10 @@
 # HANDOFF
 
-Atualizado em 10/12/2026 (America/Sao_Paulo).
+Atualizado em 14/12/2026 (America/Sao_Paulo).
 
 ## Publicação
 
+- 10/12/2026: o título da aula de lançamento pago (d185e76) foi sincronizado com o YouTube, publicado e conferido no domínio público.
 - 10/12/2026: o ensaio em artigo e vídeo no Sobre (628e783) foi publicado e conferido no domínio público, com reprodução coordenada com as aulas.
 - 09/12/2026: a correção e2ee2a1, que oculta capa e botão enquanto o iframe reproduz, foi publicada e conferida no domínio público.
 - 09/12/2026: publicados dois destaques de Aulas, três aulas complementares, o ajuste do nome no Sobre e o fluxo de trabalho direto na main. Conferidos no domínio público, com revisão dos controles durante a reprodução.
@@ -33,16 +34,17 @@ Atualizado em 10/12/2026 (America/Sao_Paulo).
 
 - Seção #aulas (02), logo após a faixa de experts e antes de Experiência em números. O menu tem "Aulas" logo após "Visão geral".
 - Dois destaques iguais: lançamento clássico (aCFcQ3DFVns) e lançamento pago (LiWZwOIjvtI), cada um com player 16:9, etiqueta, metadados, título e resumo próprios. Electric aparece nas etiquetas e nas bordas.
-- "Mais aulas" apresenta OFvRgrIOJxo, GJlZF48zVc0 e lqlG2EpRzDk nessa ordem, com título e resumo uma única vez por vídeo.
-- Em 1440 e 1024 px, os destaques têm duas colunas e as demais aulas têm três. Em 760 px, os destaques empilham e as demais têm duas colunas. Em 390 px, tudo empilha e as aulas menores usam miniatura de 120 px; ao reproduzir, o player se expande para 16:9 no próprio local.
+- "Mais aulas" apresenta OFvRgrIOJxo, GJlZF48zVc0, XNEiH2IzSBM e lqlG2EpRzDk nessa ordem, com título e resumo uma única vez por vídeo.
+- Em 1440 px, as aulas menores têm quatro colunas iguais; em 1024 e 760 px, duas colunas. O ponto de mudança para duas colunas é 1100 px. Os dois destaques mantêm duas colunas até 801 px e empilham até 800 px. Até 600 px, as aulas menores usam linhas compactas com miniatura de 120 px; ao reproduzir, o player se expande para 16:9 no próprio local.
 - Cada aula toca no seu lugar. O iframe youtube-nocookie só é criado depois do clique, com autoplay; iniciar outra aula remove o iframe anterior e restaura sua capa. A seleção antiga de cards foi removida.
 - O controle de reprodução é compartilhado com o ensaio do Sobre: apenas um vídeo do YouTube permanece ativo por vez na página.
-- As duas capas de destaque carregam sem lazy; as três menores continuam lazy. Datas e durações foram conferidas no YouTube, mantendo os títulos e resumos anteriores aprovados.
-- Botões nativos com foco visível e teclado. Os efeitos usam transform e opacity com o easing do design system, respeitando pausa global e movimento reduzido. O exemplo do manual acompanha os cinco players independentes.
+- As duas capas de destaque carregam sem lazy; as quatro menores continuam lazy. Datas e durações foram conferidas no YouTube, mantendo os títulos e resumos anteriores aprovados.
+- Botões nativos com foco visível e teclado. Os efeitos usam transform e opacity com o easing do design system, respeitando pausa global e movimento reduzido. O exemplo do manual acompanha os seis players independentes das Aulas.
 - Capa e botão ficam ocultos durante a reprodução, inclusive enquanto o iframe está carregando; ao iniciar outra aula, os controles anteriores reaparecem.
 - A aula de sites mantém "Veja os sites que construí" para #sites. "Ver o canal" encerra a seção e abre o YouTube em nova aba.
 - Os resumos das aulas aguardam revisão do autor.
 - O título do destaque de lançamento pago foi sincronizado com o YouTube em 10/12/2026: "1h36 | tudo que precisa saber sobre lançamento pago [NÍVEL INTERMEDIÁRIO]". O nome acessível do botão e o exemplo no design system acompanham a alteração.
+- A aula "Criei um sistema financeiro com Claude Code e Codex do zero" entrou após a aula de sites, com data 14/12/2026 e duração arredondada de 133 min, conferidas no YouTube. Resumo: "A construção de um sistema financeiro do zero, com Claude Code e Codex." Sem link extra.
 
 ## Estrutura
 
@@ -82,6 +84,7 @@ Atualizado em 10/12/2026 (America/Sao_Paulo).
 
 ## Validações desta entrega
 
+- A tarefa 07 foi validada localmente nas quatro larguras e nas duas URLs, com quatro aulas menores na ordem solicitada, capas alinhadas, teclado e apenas um iframe ativo entre Aulas e Sobre. Prints e relatório ficam fora do Git.
 - O ensaio com artigo e vídeo foi validado localmente em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390, com reprodução coordenada com as aulas, teclado, pausa e movimento reduzido. O restante do Sobre foi preservado.
 - A publicação de 04/12/2026 foi conferida em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390. Aulas, card editorial, imagens e navegação foram revisados no domínio público.
 - Prévia local em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390: sem rolagem horizontal, sem erros no console e sem recursos quebrados.

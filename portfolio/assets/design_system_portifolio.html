@@ -130,7 +130,7 @@ html.motion-paused *,html.motion-paused *::before,html.motion-paused *::after{an
     .lesson-video__summary{max-width:64ch;color:var(--muted);font:400 14px/1.7 var(--font-ui)}
     .lesson-library{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
     .lesson-library__title{margin-bottom:20px;color:var(--signal)}
-    .lesson-library__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+    .lesson-library__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
     .lesson-video--small .lesson-play__icon{width:56px;height:56px}
     .lesson-video--small .lesson-play__icon .icon{width:22px;height:22px}
     .lesson-video--small .lesson-play__label{display:none}
@@ -139,7 +139,7 @@ html.motion-paused *,html.motion-paused *::before,html.motion-paused *::after{an
     .lesson-sites{justify-self:start;display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--signal);font:500 13px/1.6 var(--font-ui);text-decoration:underline;text-underline-offset:4px}
     .lesson-footer{display:flex;justify-content:center;margin-top:28px}
     @media(hover:hover) and (pointer:fine){.lesson-play:hover .lesson-play__icon{transform:scale(1.06)}.lesson-video__frame:has(.lesson-play:hover) .lesson-video__cover{transform:scale(1.025)}}
-    @media(max-width:1100px){.lessons .ds-head{gap:24px}.lesson-highlights{gap:24px}.lesson-video__heading :is(h3,h4){font-size:22px}}
+    @media(max-width:1100px){.lesson-library__grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lessons .ds-head{gap:24px}.lesson-highlights{gap:24px}.lesson-video__heading :is(h3,h4){font-size:22px}}
     @media(max-width:800px){
       .lessons .ds-head{grid-template-columns:1fr;gap:20px}
       .lessons .ds-head h2{font-size:clamp(30px,5vw,40px)}
@@ -247,7 +247,17 @@ html.motion-paused *,html.motion-paused *::before,html.motion-paused *::after{an
               <a class="lesson-sites" href="#sites">Veja os sites que construí <span aria-hidden="true">↗</span></a>
             </div>
           </article>
-          <article class="lesson-video lesson-video--small" data-lesson-video data-video-id="lqlG2EpRzDk" aria-labelledby="lesson-lqlG2EpRzDk-title" data-rise style="--delay:180ms">
+          <article class="lesson-video lesson-video--small" data-lesson-video data-video-id="XNEiH2IzSBM" aria-labelledby="lesson-XNEiH2IzSBM-title" data-rise style="--delay:180ms">
+            <div class="lesson-video__frame" data-lesson-frame>
+              <img class="lesson-video__cover" data-lesson-cover src="https://i.ytimg.com/vi/XNEiH2IzSBM/hqdefault.jpg" data-fallback="https://i.ytimg.com/vi/XNEiH2IzSBM/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Criei um sistema financeiro com Claude Code e Codex do zero"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="lesson-play__label caps">Assistir à aula</span></button>
+            </div>
+            <div class="lesson-video__info">
+              <div class="lesson-video__heading"><p class="lesson-video__meta caps">14/12/2026 · 133 min</p><h4 id="lesson-XNEiH2IzSBM-title">Criei um sistema financeiro com Claude Code e Codex do zero</h4></div>
+              <p class="lesson-video__summary">A construção de um sistema financeiro do zero, com Claude Code e Codex.</p>
+            </div>
+          </article>
+          <article class="lesson-video lesson-video--small" data-lesson-video data-video-id="lqlG2EpRzDk" aria-labelledby="lesson-lqlG2EpRzDk-title" data-rise style="--delay:270ms">
             <div class="lesson-video__frame" data-lesson-frame>
               <img class="lesson-video__cover" data-lesson-cover src="https://i.ytimg.com/vi/lqlG2EpRzDk/hqdefault.jpg" data-fallback="https://i.ytimg.com/vi/lqlG2EpRzDk/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
               <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Como escrevo as copies de alta conversão de e-mail e cold call para prospecção B2B"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="lesson-play__label caps">Assistir à aula</span></button>
@@ -260,7 +270,7 @@ html.motion-paused *,html.motion-paused *::before,html.motion-paused *::after{an
           </div>
         </div>
         <div class="lesson-footer" data-rise><a class="button lesson-channel" href="https://www.youtube.com/@alissonsegecs5304" target="_blank" rel="noopener" aria-label="Ver o canal no YouTube, abre em nova aba">Ver o canal <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></div>
-</div><details><summary>Sites & aulas: especificação</summary><div class="spec-table-wrap"><table class="spec-table"><thead><tr><th scope="col">Propriedade</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>Moldura</td><td>.browser-frame: raio 16px, borda Ink 16%, barra 40px com três pontos e endereço em Courier 10px; tela 16:10. Vídeo muted, loop, playsinline, preload none, WebM e MP4 com poster WebP.</td></tr><tr><td>Card de site</td><td>.site-card: Soft Void com brilho Signal 3%, raio 20px, grid mídia/texto 1.15fr/1fr (destaque 1.5fr). Lados alternam no computador; no celular, vídeo em cima. Etiquetas .badge; botão .button 48px; .site-seal tracejado para projetos privados.</td></tr><tr><td>Movimento</td><td>Entrada com [data-rise]. O vídeo carrega e toca só com 25% do card visível (IntersectionObserver); pausa fora da tela, na pausa global e com movimento reduzido, quando o poster permanece.</td></tr><tr><td>Player de aulas</td><td>Capa do YouTube 16:9 com botão de play 88px (gradiente Electric). O iframe youtube-nocookie entra só após o clique, com autoplay. Dois destaques iguais (clássico e pago) e três aulas menores. Cada aula tem capa, metadados, título e resumo únicos. Iframe youtube-nocookie somente no clique; iniciar outra aula remove o iframe anterior. Em 1440 e 1024: duas colunas de destaques e três de aulas menores. Até 800px: destaques empilhados e duas colunas menores. Até 600px: linhas com miniatura de 120px; reproduzir expande o player 16:9 no mesmo local. Capas dos destaques sem lazy; demais lazy. Botões nativos, foco visível, transform e opacity com --ease; pausa global e movimento reduzido respeitados.</td></tr></tbody></table></div></details></div></section>
+</div><details><summary>Sites & aulas: especificação</summary><div class="spec-table-wrap"><table class="spec-table"><thead><tr><th scope="col">Propriedade</th><th scope="col">Especificação</th></tr></thead><tbody><tr><td>Moldura</td><td>.browser-frame: raio 16px, borda Ink 16%, barra 40px com três pontos e endereço em Courier 10px; tela 16:10. Vídeo muted, loop, playsinline, preload none, WebM e MP4 com poster WebP.</td></tr><tr><td>Card de site</td><td>.site-card: Soft Void com brilho Signal 3%, raio 20px, grid mídia/texto 1.15fr/1fr (destaque 1.5fr). Lados alternam no computador; no celular, vídeo em cima. Etiquetas .badge; botão .button 48px; .site-seal tracejado para projetos privados.</td></tr><tr><td>Movimento</td><td>Entrada com [data-rise]. O vídeo carrega e toca só com 25% do card visível (IntersectionObserver); pausa fora da tela, na pausa global e com movimento reduzido, quando o poster permanece.</td></tr><tr><td>Player de aulas</td><td>Capa do YouTube 16:9 com botão de play 88px (gradiente Electric). O iframe youtube-nocookie entra só após o clique, com autoplay. Dois destaques iguais (clássico e pago) e quatro aulas menores. Cada aula tem capa, metadados, título e resumo únicos. Iframe youtube-nocookie somente no clique; iniciar outra aula remove o iframe anterior. Em 1440: quatro colunas iguais de aulas menores, com capas alinhadas. Até 1100px: duas colunas menores, formando duas linhas de duas aulas. Os destaques mantêm duas colunas até 801px; até 800px, ficam empilhados. Até 600px: linhas com miniatura de 120px; reproduzir expande o player 16:9 no mesmo local. Capas dos destaques sem lazy; demais lazy. Botões nativos, foco visível, transform e opacity com --ease; pausa global e movimento reduzido respeitados.</td></tr></tbody></table></div></details></div></section>
 <div class="section-inner" style="margin-top:32px"><p class="caps accent">Ensaio em artigo e vídeo no Sobre</p><article class="article-card" aria-labelledby="ds-article-title" data-rise>
           <div class="lesson-video article-card__media" data-lesson-video data-video-id="b29oyfgzoEE" data-video-title="Por que Deus permite o mal no mundo? 3 teses para pensar" role="group" aria-labelledby="ds-article-title">
             <div class="lesson-video__frame" data-lesson-frame>
