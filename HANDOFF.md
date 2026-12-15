@@ -4,6 +4,7 @@ Atualizado em 14/12/2026 (America/Sao_Paulo).
 
 ## Publicação
 
+- 14/12/2026: a aula sobre a construção de um sistema financeiro (06fe494) foi publicada em Mais aulas e conferida no domínio público, com grade de quatro, duas e uma coluna conforme a largura.
 - 10/12/2026: o título da aula de lançamento pago (d185e76) foi sincronizado com o YouTube, publicado e conferido no domínio público.
 - 10/12/2026: o ensaio em artigo e vídeo no Sobre (628e783) foi publicado e conferido no domínio público, com reprodução coordenada com as aulas.
 - 09/12/2026: a correção e2ee2a1, que oculta capa e botão enquanto o iframe reproduz, foi publicada e conferida no domínio público.
@@ -68,6 +69,9 @@ Atualizado em 14/12/2026 (America/Sao_Paulo).
 - Manter os tokens, as fontes e as curvas de movimento do design system.
 - Preservar os ajustes de primeira dobra mobile, o carrossel de clientes e os botões de contato.
 - Manter a pausa global de animações e a preferência por movimento reduzido.
+- A primeira dobra em computadores com até 879 px de altura usa título menor, cena com altura automática e min-height:100svh. As regras de altura foram consolidadas depois da tipografia final, com a mesma especificidade. O texto mantém pelo menos 24 px de folga do cabeçalho e os botões pelo menos 16 px da barra inferior; a dobra cresce quando necessário.
+- O cartão de prova nas telas baixas acompanha o limite visível da janela para permanecer acima do botão flutuante. A composição em 1440 × 900, 1920 × 950 e no celular é preservada.
+- O cursor decorativo só aparece após receber a posição do primeiro movimento dentro da página; fica oculto na saída, na perda de foco, na pausa e no movimento reduzido. O apoio e as três metatags usam "da estratégia à operação".
 - A futura área com login seguirá o mesmo design system.
 - Numeração das seções: 02 Aulas, 03 Experiência, 04 Cases, 05 Sites, 06 Habilidades, 07 Como eu trabalho, 08 Sobre, 09 Perguntas, 10 Contato.
 - Os botões dos sites usam o estilo secundário, para manter o WhatsApp como único CTA primário.
@@ -84,6 +88,7 @@ Atualizado em 14/12/2026 (America/Sao_Paulo).
 
 ## Validações desta entrega
 
+- A primeira dobra foi conferida antes e depois nas 11 janelas da tarefa 08, nas duas URLs, sem sobreposição. Nas telas baixas de computador, a folga mínima medida foi 29 px abaixo do cabeçalho e 27 px antes da barra inferior. Comparação geométrica preservou celular e telas maiores. Cursor, pausa e movimento reduzido passaram nos testes de interação.
 - A tarefa 07 foi validada localmente nas quatro larguras e nas duas URLs, com quatro aulas menores na ordem solicitada, capas alinhadas, teclado e apenas um iframe ativo entre Aulas e Sobre. Prints e relatório ficam fora do Git.
 - O ensaio com artigo e vídeo foi validado localmente em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390, com reprodução coordenada com as aulas, teclado, pausa e movimento reduzido. O restante do Sobre foi preservado.
 - A publicação de 04/12/2026 foi conferida em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390. Aulas, card editorial, imagens e navegação foram revisados no domínio público.
