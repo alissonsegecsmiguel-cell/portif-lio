@@ -1,9 +1,10 @@
 # HANDOFF
 
-Atualizado em 14/12/2026 (America/Sao_Paulo).
+Atualizado em 15/12/2026 (America/Sao_Paulo).
 
 ## Publicação
 
+- 14/12/2026: a nova chamada de Aulas (57bc6b8) foi publicada e conferida no domínio público, com o destaque sobre funis de marketing e o rótulo superior simplificado.
 - 14/12/2026: a correção da primeira dobra em telas baixas (d87836f) foi publicada e conferida no domínio público, com cursor e crase ajustados e composição preservada no celular e nas telas grandes.
 - 14/12/2026: a aula sobre a construção de um sistema financeiro (06fe494) foi publicada em Mais aulas e conferida no domínio público, com grade de quatro, duas e uma coluna conforme a largura.
 - 10/12/2026: o título da aula de lançamento pago (d185e76) foi sincronizado com o YouTube, publicado e conferido no domínio público.
@@ -31,6 +32,9 @@ Atualizado em 14/12/2026 (America/Sao_Paulo).
 - Os vídeos carregam e tocam somente com o card visível e pausam fora da tela. Com a pausa global ou o movimento reduzido, fica só o poster.
 - O card da plataforma privada não tem link. No lugar do botão, mostra um selo de acesso restrito. O vídeo usa somente nomes genéricos e números fictícios, e a moldura mostra "painel privado".
 - O vídeo do portfólio foi gravado da prévia local, antes da inclusão das seções novas.
+- Os quatro cards usam "Ferramentas utilizadas" no lugar das etiquetas em pílula. A lista mantém o nome de cada ferramenta e logos monocromáticos de 18 px no tom secundário, com quebra natural de linha.
+- Caderninho, Igreja Kemuel e Este portfólio mostram Claude, ChatGPT, Google Flow, Codex, Claude Code, GitHub e Vercel. A plataforma privada mostra Claude, Codex, Claude Code, Google Apps Script, GitHub e Vercel. As ordens seguem essa sequência; n8n não faz parte dessas listas.
+- Os símbolos do Simple Icons são compartilhados dentro de cada HTML, sem requisições externas ou adicionais. Codex e ChatGPT usam OpenAI; Claude Code usa Claude. Google Flow aparece somente pelo nome. Fontes e licença CC0-1.0 estão em portfolio/assets/site-tools-LICENSE.txt.
 
 ## Aulas
 
@@ -77,6 +81,7 @@ Atualizado em 14/12/2026 (America/Sao_Paulo).
 - A futura área com login seguirá o mesmo design system.
 - Numeração das seções: 02 Aulas, 03 Experiência, 04 Cases, 05 Sites, 06 Habilidades, 07 Como eu trabalho, 08 Sobre, 09 Perguntas, 10 Contato.
 - Os botões dos sites usam o estilo secundário, para manter o WhatsApp como único CTA primário.
+- Todo card novo da seção Sites usa o componente de ferramentas com nomes e logos monocromáticos, documentado com exemplo no design system, em vez das antigas etiquetas em pílula.
 
 ## Decisões registradas
 
@@ -90,6 +95,7 @@ Atualizado em 14/12/2026 (America/Sao_Paulo).
 
 ## Validações desta entrega
 
+- As listas de ferramentas passaram nas quatro larguras e nas duas URLs: ordem e nomes corretos, logos monocromáticos visíveis, nomes acessíveis e quebra de linha sem rolagem horizontal. O exemplo do design system passou nas quatro larguras; a prévia por arquivo renderiza todos os logos. Scripts de vídeo e animação foram preservados.
 - A primeira dobra foi conferida antes e depois nas 11 janelas da tarefa 08, nas duas URLs, sem sobreposição. Nas telas baixas de computador, a folga mínima medida foi 29 px abaixo do cabeçalho e 27 px antes da barra inferior. Comparação geométrica preservou celular e telas maiores. Cursor, pausa e movimento reduzido passaram nos testes de interação.
 - A tarefa 07 foi validada localmente nas quatro larguras e nas duas URLs, com quatro aulas menores na ordem solicitada, capas alinhadas, teclado e apenas um iframe ativo entre Aulas e Sobre. Prints e relatório ficam fora do Git.
 - O ensaio com artigo e vídeo foi validado localmente em /portfolio e /portfolio/, nas larguras 1440, 1024, 760 e 390, com reprodução coordenada com as aulas, teclado, pausa e movimento reduzido. O restante do Sobre foi preservado.
@@ -108,6 +114,7 @@ Atualizado em 14/12/2026 (America/Sao_Paulo).
 
 ## Backlog
 
+- Adicionar o próximo card interno de Sites após disponibilização do material de demonstração com conteúdo fictício.
 - Revisar os resumos das aulas e o texto editorial nos próximos refinamentos de copy.
 
 ## Pendências que dependem de pessoas
