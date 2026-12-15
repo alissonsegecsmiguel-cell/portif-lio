@@ -4,6 +4,7 @@ Atualizado em 14/12/2026 (America/Sao_Paulo).
 
 ## Publicação
 
+- 14/12/2026: a correção da primeira dobra em telas baixas (d87836f) foi publicada e conferida no domínio público, com cursor e crase ajustados e composição preservada no celular e nas telas grandes.
 - 14/12/2026: a aula sobre a construção de um sistema financeiro (06fe494) foi publicada em Mais aulas e conferida no domínio público, com grade de quatro, duas e uma coluna conforme a largura.
 - 10/12/2026: o título da aula de lançamento pago (d185e76) foi sincronizado com o YouTube, publicado e conferido no domínio público.
 - 10/12/2026: o ensaio em artigo e vídeo no Sobre (628e783) foi publicado e conferido no domínio público, com reprodução coordenada com as aulas.
@@ -33,6 +34,7 @@ Atualizado em 14/12/2026 (America/Sao_Paulo).
 
 ## Aulas
 
+- O destaque da abertura é "Aulas completas sobre como penso os funis de marketing.". O rótulo superior mostra somente "NO YOUTUBE".
 - Seção #aulas (02), logo após a faixa de experts e antes de Experiência em números. O menu tem "Aulas" logo após "Visão geral".
 - Dois destaques iguais: lançamento clássico (aCFcQ3DFVns) e lançamento pago (LiWZwOIjvtI), cada um com player 16:9, etiqueta, metadados, título e resumo próprios. Electric aparece nas etiquetas e nas bordas.
 - "Mais aulas" apresenta OFvRgrIOJxo, GJlZF48zVc0, XNEiH2IzSBM e lqlG2EpRzDk nessa ordem, com título e resumo uma única vez por vídeo.
