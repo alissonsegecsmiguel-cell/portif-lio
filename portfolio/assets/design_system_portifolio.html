@@ -135,7 +135,7 @@ html.motion-paused *,html.motion-paused *::before,html.motion-paused *::after{an
     .lesson-video__summary{max-width:64ch;color:var(--muted);font:400 14px/1.7 var(--font-ui)}
     .lesson-library{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
     .lesson-library__title{margin-bottom:20px;color:var(--signal)}
-    .lesson-library__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+    .lesson-library__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
     .lesson-video--small .lesson-play__icon{width:56px;height:56px}
     .lesson-video--small .lesson-play__icon .icon{width:22px;height:22px}
     .lesson-video--small .lesson-play__label{display:none}
@@ -192,6 +192,16 @@ html.motion-paused *,html.motion-paused *::before,html.motion-paused *::after{an
 
     .site-demo-note{color:var(--muted);font:400 12px/1.6 var(--font-ui)}
     [data-linked-focus]:focus{outline:2px solid var(--signal);outline-offset:6px}
+
+    /* Moldura genérica de celular: reutiliza o player e os tokens de Sites. */
+    .phone-frame{width:min(100%,260px);justify-self:center;border-radius:28px;padding:8px;background:var(--void-soft);box-shadow:inset 0 1px 0 #ffffff0d,0 20px 60px #0003}
+    .phone-frame__top{display:grid;place-items:center;height:20px}
+    .phone-frame__top::before{content:'';width:32px;height:3px;border-radius:100px;background:var(--line)}
+    .phone-frame .browser-frame__screen{aspect-ratio:390/844;border-radius:16px;overflow:hidden}
+    .phone-frame__bottom{width:48px;height:3px;margin:10px auto 2px;border-radius:100px;background:var(--line)}
+    .site-access{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+    .site-access .button,.site-access .site-seal{margin-top:0}
+    @media(max-width:800px){.phone-frame{width:min(100%,230px)}}
 </style>
 </head>
 <body>
@@ -203,6 +213,7 @@ html.motion-paused *,html.motion-paused *::before,html.motion-paused *::after{an
 <symbol id="site-tool-vercel" viewBox="0 0 24 24" fill="currentColor"><path d="m12 1.608 12 20.784H0Z"/></symbol>
 <symbol id="site-tool-react" viewBox="0 0 24 24" fill="currentColor"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></symbol>
 <symbol id="site-tool-supabase" viewBox="0 0 24 24" fill="currentColor"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/></symbol>
+<symbol id="site-tool-resend" viewBox="0 0 24 24" fill="currentColor"><path d="M2.023 0v24h5.553v-8.434h2.998L15.326 24h6.65l-5.372-9.258a7.652 7.652 0 0 0 3.316-3.016c.709-1.21 1.062-2.57 1.062-4.08 0-1.462-.353-2.767-1.062-3.91-.709-1.165-1.692-2.079-2.95-2.742C15.737.331 14.355 0 12.823 0Zm5.553 4.87h4.219c.731 0 1.349.125 1.851.376.526.252.925.618 1.2 1.098.274.457.412.994.412 1.611S15.132 9.12 14.88 9.6c-.229.48-.572.856-1.03 1.13-.434.252-.948.38-1.542.38H7.576Z"/></symbol>
   </defs></svg>
 
 <a class="skip-link" href="#fundamentos">Pular para o design system</a>
@@ -227,7 +238,38 @@ html.motion-paused *,html.motion-paused *::before,html.motion-paused *::after{an
                   <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-github"/></svg><span>GitHub</span></li>
                   <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-vercel"/></svg><span>Vercel</span></li>
                 </ul>
-              </div><p class="site-seal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Plataforma privada · acesso só para clientes</p><button class="button" type="button">Visitar o site <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></button></div></article><p class="caps" style="margin:32px 0 16px">Variação: uso interno com nota de demonstração</p>          <article class="site-card" id="site-sistema-financeiro-demo" tabindex="-1" data-linked-focus aria-labelledby="site-sistema-financeiro-demo-title">
+              </div><p class="site-seal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Plataforma privada · acesso só para clientes</p><button class="button" type="button">Visitar o site <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></button></div></article><p class="caps" style="margin:32px 0 16px">Moldura de celular · app para membros</p><article class="site-card" id="site-app-kemuel-demo" tabindex="-1" data-linked-focus aria-labelledby="site-app-kemuel-demo-title">
+            <figure class="browser-frame phone-frame" data-site-video>
+              <div class="phone-frame__top" aria-hidden="true"></div>
+              <div class="browser-frame__screen">
+                <img src="sites/app-kemuel.webp" alt="" width="390" height="844" loading="lazy" decoding="async">
+                <video muted loop playsinline preload="none" poster="sites/app-kemuel.webp" width="390" height="844" aria-label="Demonstração do app da Igreja Kemuel com dados fictícios"><source data-src="sites/app-kemuel.webm" type="video/webm"><source data-src="sites/app-kemuel.mp4" type="video/mp4"></video>
+              </div>
+              <div class="phone-frame__bottom" aria-hidden="true"></div>
+            </figure>
+            <div class="site-card__body">
+              <p class="caps site-card__type">App para membros · instalável no celular</p>
+              <h3 id="site-app-kemuel-demo-title">App da Igreja Kemuel</h3>
+              <p>O app dos membros da igreja: cada um entra com a própria conta e tem um cartão de membro digital, com QR conferido na hora. Materiais, blog e discipulado ficam no mesmo lugar, e o app se instala no celular sem passar pela loja.</p>
+              <div class="site-tools">
+                <p class="site-tools__label caps" id="site-tools-app-kemuel-demo-label">Ferramentas utilizadas</p>
+                <ul class="site-tools__list" aria-labelledby="site-tools-app-kemuel-demo-label">
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-claude"/></svg><span>Claude Code</span></li>
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-openai"/></svg><span>Codex</span></li>
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-vercel"/></svg><span>Vercel</span></li>
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-github"/></svg><span>GitHub</span></li>
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-supabase"/></svg><span>Supabase</span></li>
+                  <li class="site-tool"><svg class="site-tool__icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="#site-tool-resend"/></svg><span>Resend</span></li>
+                </ul>
+                <p class="site-demo-note">Vídeo gravado com dados fictícios.</p>
+              </div>
+              <div class="site-access">
+                <a class="button" href="https://app.igrejakemuel.com.br/entrar" target="_blank" rel="noopener" aria-label="Ver a tela de entrada do app da Igreja Kemuel, abre em nova aba">Ver a tela de entrada <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+                <p class="site-seal"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Acesso só para membros</p>
+              </div>
+              <a class="button" href="#aula-app-kemuel-demo">Ver a aula de como foi feito <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+            </div>
+          </article><p class="caps" style="margin:32px 0 16px">Variação: uso interno com nota de demonstração</p>          <article class="site-card" id="site-sistema-financeiro-demo" tabindex="-1" data-linked-focus aria-labelledby="site-sistema-financeiro-demo-title">
             <figure class="browser-frame" data-site-video>
               <div class="browser-frame__bar" aria-hidden="true"><span class="browser-frame__dots"><i></i><i></i><i></i></span><span class="browser-frame__url">sistema interno</span></div>
               <div class="browser-frame__screen">
@@ -302,6 +344,17 @@ html.motion-paused *,html.motion-paused *::before,html.motion-paused *::after{an
               <div class="lesson-video__heading"><p class="lesson-video__meta caps">25/11/2026 · 81 min</p><h4 id="lesson-GJlZF48zVc0-title">Site com IA do zero ao ar: Claude Code, Codex, VS Code e Vercel</h4></div>
               <p class="lesson-video__summary">Como eu construo e publico um site com IA, do primeiro arquivo ao domínio no ar.</p>
               <a class="lesson-sites" href="#sites">Veja os sites que construí <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="lesson-video lesson-video--small" id="aula-app-kemuel-demo" tabindex="-1" data-linked-focus data-lesson-video data-video-id="noJ61WgZPZ0" aria-labelledby="lesson-noJ61WgZPZ0-demo-title" >
+            <div class="lesson-video__frame" data-lesson-frame>
+              <img class="lesson-video__cover" data-lesson-cover src="https://i.ytimg.com/vi/noJ61WgZPZ0/hqdefault.jpg" data-fallback="https://i.ytimg.com/vi/noJ61WgZPZ0/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async">
+              <button class="lesson-play" type="button" data-lesson-play aria-label="Reproduzir a aula Como criar um aplicativo com IA do zero"><span class="lesson-play__icon" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7Z"/></svg></span><span class="lesson-play__label caps">Assistir à aula</span></button>
+            </div>
+            <div class="lesson-video__info">
+              <div class="lesson-video__heading"><p class="lesson-video__meta caps">16/12/2026 · 125 min</p><h4 id="lesson-noJ61WgZPZ0-demo-title">Como criar um aplicativo com IA do zero</h4></div>
+              <p class="lesson-video__summary">A construção do app da Igreja Kemuel do zero, com Claude, Codex, Vercel e Supabase.</p>
+              <a class="lesson-sites" href="#site-app-kemuel-demo">Veja o app na seção Sites <span aria-hidden="true">↗</span></a>
             </div>
           </article>
           <article class="lesson-video lesson-video--small" id="aula-sistema-financeiro-demo" tabindex="-1" data-linked-focus data-lesson-video data-video-id="XNEiH2IzSBM" aria-labelledby="lesson-XNEiH2IzSBM-title" data-rise style="--delay:180ms">

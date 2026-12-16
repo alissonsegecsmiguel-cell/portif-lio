@@ -13,6 +13,8 @@ vercel: https://github.com/simple-icons/simple-icons/blob/16.0.0/icons/vercel.sv
 react: https://github.com/simple-icons/simple-icons/blob/16.0.0/icons/react.svg
 supabase: https://github.com/simple-icons/simple-icons/blob/16.0.0/icons/supabase.svg
 
+resend: https://github.com/simple-icons/simple-icons/blob/16.0.0/icons/resend.svg
+
 Claude and Claude Code use claude. ChatGPT and Codex use openai.
 OpenAI uses version 13.21.0, where this icon is included.
 Other symbols use version 16.0.0.

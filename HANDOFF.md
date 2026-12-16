@@ -1,8 +1,10 @@
 # HANDOFF
 
-Atualizado em 15/12/2026 (America/Sao_Paulo).
+Atualizado em 16/12/2026 (America/Sao_Paulo).
 
 ## Publicação
+
+- 15/12/2026: o card do sistema financeiro (bb4e633) foi publicado e conferido no domínio público, com vídeo de demonstração e links recíprocos entre o sistema e a aula.
 
 - 15/12/2026: as ferramentas nos cards de Sites (4944a96) foram publicadas e conferidas no domínio público, com logos locais monocromáticos e quebra de linha no celular.
 
@@ -28,15 +30,17 @@ Atualizado em 15/12/2026 (America/Sao_Paulo).
 ## Sites
 
 - Seção #sites (05), entre Cases e Habilidades, com o link "Sites" no menu, entre Resultados e Habilidades.
-- Cinco cards: Caderninho na Mão, Igreja Kemuel, Plataforma financeira privada, Sistema financeiro da agência e Este portfólio. O primeiro é o destaque.
-- Cada card tem um vídeo curto dentro de uma moldura de navegador. No computador, o lado do vídeo alterna; no celular, o vídeo fica em cima.
+- Seis cards: Caderninho na Mão, Igreja Kemuel, App da Igreja Kemuel, Plataforma financeira privada, Sistema financeiro da agência e Este portfólio. O primeiro é o destaque.
+- Cada card tem um vídeo curto dentro de uma moldura de navegador, com exceção do app da Kemuel, que usa uma moldura genérica de celular. No computador, o lado do vídeo alterna; no celular, o vídeo fica em cima.
 - Vídeos em portfolio/assets/sites/: MP4 (H.264) e WebM (VP9), com 8 a 12 segundos, sem áudio e com até 1,5 MB cada, além de um poster WebP do primeiro quadro.
 - Os vídeos carregam e tocam somente com o card visível e pausam fora da tela. Com a pausa global ou o movimento reduzido, fica só o poster.
 - O card da plataforma privada não tem link. No lugar do botão, mostra um selo de acesso restrito. O vídeo usa somente nomes genéricos e números fictícios, e a moldura mostra "painel privado".
 - O card do sistema financeiro usa exclusivamente o modo de demonstração, com seis quadros revisados antes do uso. Mostra a nota "Vídeo gravado com dados fictícios." e o selo "Uso interno · sem acesso público". Sua lista de ferramentas é Claude, Codex, Claude Code, React, Supabase, GitHub e Vercel.
 - O card #site-sistema-financeiro e a aula #aula-sistema-financeiro têm links recíprocos com foco visível, sem iniciar a aula automaticamente.
+- O card #site-app-kemuel fica após o site da igreja, com vídeo vertical de 390 × 844, apenas dados fictícios e silhuetas neutras. O exemplo está no design system; a reprodução reutiliza o controle dos vídeos de Sites.
+- O app mostra Claude Code, Codex, Vercel, GitHub, Supabase e Resend, nessa ordem. "Ver a tela de entrada" abre apenas o acesso público em nova aba; o selo informa "Acesso só para membros". Card e aula #aula-app-kemuel têm links recíprocos com foco visível, sem iniciar o player.
 - O vídeo do portfólio foi gravado da prévia local, antes da inclusão das seções novas.
-- Os cinco cards usam "Ferramentas utilizadas" no lugar das etiquetas em pílula. A lista mantém o nome de cada ferramenta e logos monocromáticos de 18 px no tom secundário, com quebra natural de linha.
+- Os seis cards usam "Ferramentas utilizadas" no lugar das etiquetas em pílula. A lista mantém o nome de cada ferramenta e logos monocromáticos de 18 px no tom secundário, com quebra natural de linha.
 - Caderninho, Igreja Kemuel e Este portfólio mostram Claude, ChatGPT, Google Flow, Codex, Claude Code, GitHub e Vercel. A plataforma privada mostra Claude, Codex, Claude Code, Google Apps Script, GitHub e Vercel. As ordens seguem essa sequência; n8n não faz parte dessas listas.
 - Os símbolos do Simple Icons são compartilhados dentro de cada HTML, sem requisições externas ou adicionais. Codex e ChatGPT usam OpenAI; Claude Code usa Claude. Google Flow aparece somente pelo nome. Fontes e licença CC0-1.0 estão em portfolio/assets/site-tools-LICENSE.txt.
 
@@ -45,24 +49,26 @@ Atualizado em 15/12/2026 (America/Sao_Paulo).
 - O destaque da abertura é "Aulas completas sobre como penso os funis de marketing.". O rótulo superior mostra somente "NO YOUTUBE".
 - Seção #aulas (02), logo após a faixa de experts e antes de Experiência em números. O menu tem "Aulas" logo após "Visão geral".
 - Dois destaques iguais: lançamento clássico (aCFcQ3DFVns) e lançamento pago (LiWZwOIjvtI), cada um com player 16:9, etiqueta, metadados, título e resumo próprios. Electric aparece nas etiquetas e nas bordas.
-- "Mais aulas" apresenta OFvRgrIOJxo, GJlZF48zVc0, XNEiH2IzSBM e lqlG2EpRzDk nessa ordem, com título e resumo uma única vez por vídeo.
-- Em 1440 px, as aulas menores têm quatro colunas iguais; em 1024 e 760 px, duas colunas. O ponto de mudança para duas colunas é 1100 px. Os dois destaques mantêm duas colunas até 801 px e empilham até 800 px. Até 600 px, as aulas menores usam linhas compactas com miniatura de 120 px; ao reproduzir, o player se expande para 16:9 no próprio local.
+- "Mais aulas" apresenta OFvRgrIOJxo, GJlZF48zVc0, noJ61WgZPZ0, XNEiH2IzSBM e lqlG2EpRzDk nessa ordem, com título e resumo uma única vez por vídeo.
+- Em 1440 px, as cinco aulas menores têm três colunas (3 + 2); em 1024 e 760 px, duas colunas. O ponto de mudança para duas colunas é 1100 px. Os dois destaques mantêm duas colunas até 801 px e empilham até 800 px. Até 600 px, as aulas menores usam linhas compactas com miniatura de 120 px; ao reproduzir, o player se expande para 16:9 no próprio local.
 - Cada aula toca no seu lugar. O iframe youtube-nocookie só é criado depois do clique, com autoplay; iniciar outra aula remove o iframe anterior e restaura sua capa. A seleção antiga de cards foi removida.
 - O controle de reprodução é compartilhado com o ensaio do Sobre: apenas um vídeo do YouTube permanece ativo por vez na página.
-- As duas capas de destaque carregam sem lazy; as quatro menores continuam lazy. Datas e durações foram conferidas no YouTube, mantendo os títulos e resumos anteriores aprovados.
-- Botões nativos com foco visível e teclado. Os efeitos usam transform e opacity com o easing do design system, respeitando pausa global e movimento reduzido. O exemplo do manual acompanha os seis players independentes das Aulas.
+- As duas capas de destaque carregam sem lazy; as cinco menores continuam lazy. Datas e durações foram conferidas no YouTube, mantendo os títulos e resumos anteriores aprovados.
+- Botões nativos com foco visível e teclado. Os efeitos usam transform e opacity com o easing do design system, respeitando pausa global e movimento reduzido. O exemplo do manual acompanha os sete players independentes das Aulas.
 - Capa e botão ficam ocultos durante a reprodução, inclusive enquanto o iframe está carregando; ao iniciar outra aula, os controles anteriores reaparecem.
 - A aula de sites mantém "Veja os sites que construí" para #sites. "Ver o canal" encerra a seção e abre o YouTube em nova aba.
 - Os resumos das aulas aguardam revisão do autor.
 - O título do destaque de lançamento pago foi sincronizado com o YouTube em 10/12/2026: "1h36 | tudo que precisa saber sobre lançamento pago [NÍVEL INTERMEDIÁRIO]". O nome acessível do botão e o exemplo no design system acompanham a alteração.
 - A aula "Criei um sistema financeiro com Claude Code e Codex do zero" entrou após a aula de sites, com data 14/12/2026 e duração arredondada de 133 min, conferidas no YouTube. Resumo: "A construção de um sistema financeiro do zero, com Claude Code e Codex." Agora inclui "Veja o sistema na seção Sites" para o novo card.
 
+- A aula "Como criar um aplicativo com IA do zero" (noJ61WgZPZ0) fica entre a aula de sites e a do sistema financeiro. Publicação em 16/12/2026 e duração arredondada de 125 min, conferidas no YouTube. Resumo: "A construção do app da Igreja Kemuel do zero, com Claude, Codex, Vercel e Supabase."
+
 ## Estrutura
 
 - portfolio/index.html: página principal do portfólio.
 - portfolio/assets/: imagens, vídeos, ícones e fontes utilizados pelo site.
 - portfolio/assets/sites/: vídeos e posters da seção Sites.
-- portfolio/assets/design_system_portifolio.html: referência de identidade visual. Agora inclui a moldura de navegador, o card de site, o selo privado e o player de aulas, com exemplo e especificação.
+- portfolio/assets/design_system_portifolio.html: referência de identidade visual. Agora inclui a moldura de navegador, a moldura de celular, o card de site, o selo privado e o player de aulas, com exemplo e especificação.
 - vercel.json: rotas e configuração de publicação.
 - serve.cjs: prévia local; passou a servir .webm como video/webm.
 - .vercelignore: arquivos auxiliares excluídos do deploy.
@@ -98,6 +104,8 @@ Atualizado em 15/12/2026 (America/Sao_Paulo).
 - Vídeos de projetos privados usam somente dados fictícios e nomes genéricos, conferidos quadro a quadro antes do uso.
 
 ## Validações desta entrega
+
+- O card do app, a moldura de celular e as cinco aulas menores foram conferidos nas quatro larguras e nas duas URLs. Os links recíprocos têm foco visível sem autoplay; o novo player compartilha a regra de um vídeo ativo por vez. Seis quadros da demonstração foram revisados individualmente, com apenas dados fictícios. Pausa, retomada, visibilidade e movimento reduzido foram preservados.
 
 - O novo card foi conferido nas quatro larguras e nas duas URLs, com cinco projetos, alternância da mídia e ferramentas locais. Os links recíprocos recebem foco visível por clique e teclado sem abrir o player. O vídeo respeita visibilidade, pausa global e movimento reduzido. O manual inclui a variante com nota de demonstração.
 
